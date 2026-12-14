@@ -1,0 +1,6 @@
+{
+  "name": "Himmlische Familie – Friedensportal",
+  "description": "Interaktives 3D-Friedensportal mit Himmlischem Engel, zweisprachigem Wertebekenntnis (DE/EN) und unverbindlicher Zusammenführung aller PDF-Kompendien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1430 @@
+[
+  {
+    "index": 1,
+    "state": "Abchasien",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Georgien, Russland"
+  },
+  {
+    "index": 2,
+    "state": "Afghanistan",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Volksrepublik China, Iran, Pakistan, Tadschikistan, Turkmenistan, Usbekistan"
+  },
+  {
+    "index": 3,
+    "state": "Ägypten",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Israel, Libyen, Staat Palästina, Sudan"
+  },
+  {
+    "index": 4,
+    "state": "Albanien",
+    "countRecognized": 3,
+    "countTotal": 4,
+    "neighborsAndNotes": "Griechenland, Kosovo, Montenegro, Nordmazedonien"
+  },
+  {
+    "index": 5,
+    "state": "Algerien",
+    "countRecognized": 6,
+    "countTotal": 7,
+    "neighborsAndNotes": "Libyen, Mali, Marokko, Mauretanien, Niger, Tunesien, Westsahara"
+  },
+  {
+    "index": 6,
+    "state": "Andorra",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Frankreich, Spanien"
+  },
+  {
+    "index": 7,
+    "state": "Angola",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Demokratische Republik Kongo, Republik Kongo, Namibia, Sambia"
+  },
+  {
+    "index": 8,
+    "state": "Antigua und Barbuda",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 9,
+    "state": "Äquatorialguinea",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Gabun, Kamerun"
+  },
+  {
+    "index": 10,
+    "state": "Argentinien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Bolivien, Brasilien, Chile, Paraguay, Uruguay"
+  },
+  {
+    "index": 11,
+    "state": "Armenien",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Aserbaidschan, Georgien, Iran, Türkei"
+  },
+  {
+    "index": 12,
+    "state": "Aserbaidschan",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Armenien, Georgien, Iran, Russland, Türkei (durch Exklave Nachitschewan)"
+  },
+  {
+    "index": 13,
+    "state": "Äthiopien",
+    "countRecognized": 6,
+    "countTotal": 7,
+    "neighborsAndNotes": "Eritrea, Dschibuti, Kenia, Somalia, Somaliland, Sudan, Südsudan"
+  },
+  {
+    "index": 14,
+    "state": "Australien",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 15,
+    "state": "Bahamas",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 16,
+    "state": "Bahrain",
+    "countRecognized": 0,
+    "countTotal": 1,
+    "neighborsAndNotes": "Saudi-Arabien (durch die Brücke King Fahd Causeway)"
+  },
+  {
+    "index": 17,
+    "state": "Bangladesch",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Indien, Myanmar"
+  },
+  {
+    "index": 18,
+    "state": "Barbados",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 19,
+    "state": "Belarus",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Lettland, Litauen, Polen, Russland, Ukraine"
+  },
+  {
+    "index": 20,
+    "state": "Belgien",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Deutschland, Frankreich, Luxemburg, Niederlande"
+  },
+  {
+    "index": 21,
+    "state": "Belize",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Guatemala, Mexiko"
+  },
+  {
+    "index": 22,
+    "state": "Benin",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Burkina Faso, Niger, Nigeria, Togo"
+  },
+  {
+    "index": 23,
+    "state": "Bhutan",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Volksrepublik China, Indien"
+  },
+  {
+    "index": 24,
+    "state": "Bolivien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Argentinien, Brasilien, Chile, Paraguay, Peru"
+  },
+  {
+    "index": 25,
+    "state": "Bosnien und Herzegowina",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Kroatien, Montenegro, Serbien"
+  },
+  {
+    "index": 26,
+    "state": "Botswana",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Namibia, Sambia, Simbabwe, Südafrika"
+  },
+  {
+    "index": 27,
+    "state": "Brasilien",
+    "countRecognized": 9,
+    "countTotal": 10,
+    "neighborsAndNotes": "Argentinien, Bolivien, Guyana, Kolumbien, Paraguay, Peru, Suriname, Uruguay, Venezuela, Frankreich (durch Französisch-Guayana)"
+  },
+  {
+    "index": 28,
+    "state": "Brunei",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Malaysia"
+  },
+  {
+    "index": 29,
+    "state": "Bulgarien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Griechenland, Nordmazedonien, Rumänien, Serbien, Türkei"
+  },
+  {
+    "index": 30,
+    "state": "Burkina Faso",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Benin, Elfenbeinküste, Ghana, Mali, Niger, Togo"
+  },
+  {
+    "index": 31,
+    "state": "Burundi",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Demokratische Republik Kongo, Ruanda, Tansania"
+  },
+  {
+    "index": 32,
+    "state": "Chile",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Argentinien, Bolivien, Peru"
+  },
+  {
+    "index": 33,
+    "state": "China, Republik",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inseln)"
+  },
+  {
+    "index": 34,
+    "state": "China, Volksrepublik",
+    "countRecognized": 14,
+    "countTotal": 14,
+    "neighborsAndNotes": "Afghanistan, Bhutan, Indien, Kasachstan, Kirgistan, Laos, Mongolei, Myanmar, Nepal, Nordkorea, Pakistan, Russland, Tadschikistan, Vietnam"
+  },
+  {
+    "index": 35,
+    "state": "Cookinseln",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inseln)"
+  },
+  {
+    "index": 36,
+    "state": "Costa Rica",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Nicaragua, Panama"
+  },
+  {
+    "index": 37,
+    "state": "Dänemark, Königreich",
+    "countRecognized": 1,
+    "countTotal": 3,
+    "neighborsAndNotes": "Deutschland, Brücke zu Schweden, Kanada (durch Grönlands Hans-Insel)"
+  },
+  {
+    "index": 38,
+    "state": "Deutschland",
+    "countRecognized": 9,
+    "countTotal": 9,
+    "neighborsAndNotes": "Belgien, Dänemark, Frankreich, Luxemburg, Niederlande, Österreich, Polen, Schweiz, Tschechien"
+  },
+  {
+    "index": 39,
+    "state": "Dominica",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 40,
+    "state": "Dominikanische Republik",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Haiti"
+  },
+  {
+    "index": 41,
+    "state": "Dschibuti",
+    "countRecognized": 3,
+    "countTotal": 4,
+    "neighborsAndNotes": "Äthiopien, Eritrea, Somalia, Somaliland"
+  },
+  {
+    "index": 42,
+    "state": "Ecuador",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Kolumbien, Peru"
+  },
+  {
+    "index": 43,
+    "state": "El Salvador",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Guatemala, Honduras"
+  },
+  {
+    "index": 44,
+    "state": "Elfenbeinküste",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Burkina Faso, Ghana, Guinea, Liberia, Mali"
+  },
+  {
+    "index": 45,
+    "state": "Eritrea",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Äthiopien, Dschibuti, Sudan"
+  },
+  {
+    "index": 46,
+    "state": "Estland",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Lettland, Russland"
+  },
+  {
+    "index": 47,
+    "state": "Eswatini",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Mosambik, Südafrika"
+  },
+  {
+    "index": 48,
+    "state": "Fidschi",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 49,
+    "state": "Finnland",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Norwegen, Russland, Schweden"
+  },
+  {
+    "index": 50,
+    "state": "Frankreich",
+    "countRecognized": 8,
+    "countTotal": 12,
+    "neighborsAndNotes": "Andorra, Belgien, Deutschland, Italien, Luxemburg, Monaco, Schweiz, Spanien, Vereinigtes Königreich (durch den Eurotunnel). Außerhalb Europas: Brasilien und Suriname (durch Französisch- Guayana in Südamerika), Niederlande (durch Saint-Martin in der Karibik)"
+  },
+  {
+    "index": 51,
+    "state": "Gabun",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Äquatorialguinea, Kamerun, Republik Kongo"
+  },
+  {
+    "index": 52,
+    "state": "Gambia",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Senegal"
+  },
+  {
+    "index": 53,
+    "state": "Georgien",
+    "countRecognized": 4,
+    "countTotal": 6,
+    "neighborsAndNotes": "Abchasien, Armenien, Aserbaidschan, Russland, Südossetien, Türkei"
+  },
+  {
+    "index": 54,
+    "state": "Ghana",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Burkina Faso, Elfenbeinküste, Togo"
+  },
+  {
+    "index": 55,
+    "state": "Grenada",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 56,
+    "state": "Griechenland",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Albanien, Bulgarien, Nordmazedonien, Türkei"
+  },
+  {
+    "index": 57,
+    "state": "Guatemala",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Belize, El Salvador, Honduras, Mexiko"
+  },
+  {
+    "index": 58,
+    "state": "Guinea",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Elfenbeinküste, Guinea-Bissau, Liberia, Mali, Senegal, Sierra Leone"
+  },
+  {
+    "index": 59,
+    "state": "Guinea-Bissau",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Guinea, Senegal"
+  },
+  {
+    "index": 60,
+    "state": "Guyana",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Brasilien, Suriname, Venezuela"
+  },
+  {
+    "index": 61,
+    "state": "Haiti",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Dominikanische Republik"
+  },
+  {
+    "index": 62,
+    "state": "Honduras",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "El Salvador, Guatemala, Nicaragua"
+  },
+  {
+    "index": 63,
+    "state": "Indien",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Bangladesch, Bhutan, Volksrepublik China, Myanmar, Nepal, Pakistan"
+  },
+  {
+    "index": 64,
+    "state": "Indonesien",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Malaysia, Osttimor, Papua-Neuguinea"
+  },
+  {
+    "index": 65,
+    "state": "Irak",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Iran, Jordanien, Kuwait, Saudi-Arabien, Syrien, Türkei"
+  },
+  {
+    "index": 66,
+    "state": "Iran",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Afghanistan, Armenien, Aserbaidschan, Irak, Pakistan, Türkei, Turkmenistan"
+  },
+  {
+    "index": 67,
+    "state": "Irland",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Vereinigtes Königreich (durch Nordirland)"
+  },
+  {
+    "index": 68,
+    "state": "Island",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 69,
+    "state": "Israel",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Ägypten, Jordanien, Libanon, Staat Palästina, Syrien"
+  },
+  {
+    "index": 70,
+    "state": "Italien",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Frankreich, Österreich, San Marino, Schweiz, Slowenien, Vatikanstadt"
+  },
+  {
+    "index": 71,
+    "state": "Jamaika",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 72,
+    "state": "Japan",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 73,
+    "state": "Jemen",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Oman, Saudi-Arabien"
+  },
+  {
+    "index": 74,
+    "state": "Jordanien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Irak, Israel, Staat Palästina, Saudi-Arabien, Syrien"
+  },
+  {
+    "index": 75,
+    "state": "Kambodscha",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Laos, Thailand, Vietnam"
+  },
+  {
+    "index": 76,
+    "state": "Kamerun",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Äquatorialguinea, Gabun, Nigeria, Republik Kongo, Tschad, Zentralafrikanische Republik"
+  },
+  {
+    "index": 77,
+    "state": "Kanada",
+    "countRecognized": 1,
+    "countTotal": 2,
+    "neighborsAndNotes": "Vereinigte Staaten, Königreich Dänemark (durch Grönlands Hans-Insel)"
+  },
+  {
+    "index": 78,
+    "state": "Kap Verde",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 79,
+    "state": "Kasachstan",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Volksrepublik China, Kirgisistan, Russland, Turkmenistan, Usbekistan"
+  },
+  {
+    "index": 80,
+    "state": "Katar",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Saudi-Arabien"
+  },
+  {
+    "index": 81,
+    "state": "Kenia",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Äthiopien, Somalia, Südsudan, Tansania, Uganda"
+  },
+  {
+    "index": 82,
+    "state": "Kirgisistan",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Volksrepublik China, Kasachstan, Tadschikistan, Usbekistan"
+  },
+  {
+    "index": 83,
+    "state": "Kiribati",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 84,
+    "state": "Kolumbien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Brasilien, Ecuador, Panama, Peru, Venezuela"
+  },
+  {
+    "index": 85,
+    "state": "Komoren",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 86,
+    "state": "Kongo, Demokratische Republik",
+    "countRecognized": 9,
+    "countTotal": 9,
+    "neighborsAndNotes": "Angola, Burundi, Republik Kongo, Ruanda, Sambia, Südsudan, Tansania, Uganda, Zentralafrikanische Republik"
+  },
+  {
+    "index": 87,
+    "state": "Kongo, Republik",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Angola, Demokratische Republik Kongo, Gabun, Kamerun, Zentralafrikanische Republik"
+  },
+  {
+    "index": 88,
+    "state": "Korea, Nord",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Volksrepublik China, Russland, Südkorea"
+  },
+  {
+    "index": 89,
+    "state": "Korea, Süd",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Nordkorea"
+  },
+  {
+    "index": 90,
+    "state": "Kosovo",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Albanien, Montenegro, Nordmazedonien, Serbien"
+  },
+  {
+    "index": 91,
+    "state": "Kroatien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Bosnien und Herzegowina, Montenegro, Slowenien, Serbien, Ungarn"
+  },
+  {
+    "index": 92,
+    "state": "Kuba",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 93,
+    "state": "Kuwait",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Irak, Saudi-Arabien"
+  },
+  {
+    "index": 94,
+    "state": "Laos",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Volksrepublik China, Kambodscha, Myanmar, Thailand, Vietnam"
+  },
+  {
+    "index": 95,
+    "state": "Lesotho",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Südafrika"
+  },
+  {
+    "index": 96,
+    "state": "Lettland",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Belarus, Estland, Litauen, Russland"
+  },
+  {
+    "index": 97,
+    "state": "Libanon",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Israel, Syrien"
+  },
+  {
+    "index": 98,
+    "state": "Liberia",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Elfenbeinküste, Guinea, Sierra Leone"
+  },
+  {
+    "index": 99,
+    "state": "Libyen",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Ägypten, Algerien, Niger, Sudan, Tschad, Tunesien"
+  },
+  {
+    "index": 100,
+    "state": "Liechtenstein",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Österreich, Schweiz"
+  },
+  {
+    "index": 101,
+    "state": "Litauen",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Belarus, Lettland, Polen, Russland"
+  },
+  {
+    "index": 102,
+    "state": "Luxemburg",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Belgien, Deutschland, Frankreich"
+  },
+  {
+    "index": 103,
+    "state": "Madagaskar",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 104,
+    "state": "Malawi",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Mosambik, Sambia, Tansania"
+  },
+  {
+    "index": 105,
+    "state": "Malaysia",
+    "countRecognized": 3,
+    "countTotal": 4,
+    "neighborsAndNotes": "Brunei, Indonesien, Thailand, Singapur (durch Damm Johor–Singapore Causeway und Brücke Malaysia-Singapore Second Link)"
+  },
+  {
+    "index": 106,
+    "state": "Malediven",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 107,
+    "state": "Mali",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Algerien, Burkina Faso, Elfenbeinküste, Guinea, Mauretanien, Niger, Senegal"
+  },
+  {
+    "index": 108,
+    "state": "Malta",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 109,
+    "state": "Marokko",
+    "countRecognized": 2,
+    "countTotal": 3,
+    "neighborsAndNotes": "Algerien, Spanien, Westsahara"
+  },
+  {
+    "index": 110,
+    "state": "Marshallinseln",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 111,
+    "state": "Mauretanien",
+    "countRecognized": 3,
+    "countTotal": 4,
+    "neighborsAndNotes": "Algerien, Mali, Senegal, Westsahara"
+  },
+  {
+    "index": 112,
+    "state": "Mauritius",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 113,
+    "state": "Mexiko",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Belize, Guatemala, Vereinigte Staaten"
+  },
+  {
+    "index": 114,
+    "state": "Mikronesien",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 115,
+    "state": "Moldau",
+    "countRecognized": 2,
+    "countTotal": 3,
+    "neighborsAndNotes": "Rumänien, Transnistrien, Ukraine"
+  },
+  {
+    "index": 116,
+    "state": "Monaco",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Frankreich"
+  },
+  {
+    "index": 117,
+    "state": "Mongolei",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Volksrepublik China, Russland"
+  },
+  {
+    "index": 118,
+    "state": "Montenegro",
+    "countRecognized": 4,
+    "countTotal": 5,
+    "neighborsAndNotes": "Albanien, Bosnien und Herzegowina, Kosovo, Kroatien, Serbien"
+  },
+  {
+    "index": 119,
+    "state": "Mosambik",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Malawi, Sambia, Simbabwe, Südafrika, Eswatini, Tansania"
+  },
+  {
+    "index": 120,
+    "state": "Myanmar",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Bangladesch, Volksrepublik China, Indien, Laos, Thailand"
+  },
+  {
+    "index": 121,
+    "state": "Namibia",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Angola, Botswana, Sambia, Südafrika"
+  },
+  {
+    "index": 122,
+    "state": "Nauru",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 123,
+    "state": "Nepal",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Volksrepublik China, Indien"
+  },
+  {
+    "index": 124,
+    "state": "Neuseeland",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 125,
+    "state": "Nicaragua",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Costa Rica, Honduras"
+  },
+  {
+    "index": 126,
+    "state": "Niederlande",
+    "countRecognized": 2,
+    "countTotal": 3,
+    "neighborsAndNotes": "Belgien, Deutschland. Außerhalb Europas: Frankreich (durch Sint Maarten in der Karibik)"
+  },
+  {
+    "index": 127,
+    "state": "Niger",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Algerien, Benin, Burkina Faso, Libyen, Mali, Nigeria, Tschad"
+  },
+  {
+    "index": 128,
+    "state": "Nigeria",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Benin, Kamerun, Niger, Tschad"
+  },
+  {
+    "index": 129,
+    "state": "Niue",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Insel)"
+  },
+  {
+    "index": 130,
+    "state": "Nordmazedonien",
+    "countRecognized": 4,
+    "countTotal": 5,
+    "neighborsAndNotes": "Albanien, Bulgarien, Griechenland, Kosovo, Serbien"
+  },
+  {
+    "index": 131,
+    "state": "Nordzypern",
+    "countRecognized": 1,
+    "countTotal": 2,
+    "neighborsAndNotes": "Republik Zypern. Sonstige Grenzen: Vereinigtes Königreich (durch Akrotiri und Dekelia)"
+  },
+  {
+    "index": 132,
+    "state": "Norwegen",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Finnland, Russland, Schweden"
+  },
+  {
+    "index": 133,
+    "state": "Oman",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Jemen, Saudi-Arabien, Vereinigte Arabische Emirate"
+  },
+  {
+    "index": 134,
+    "state": "Österreich",
+    "countRecognized": 8,
+    "countTotal": 8,
+    "neighborsAndNotes": "Deutschland, Italien, Liechtenstein, Schweiz, Slowakei, Slowenien, Tschechien, Ungarn"
+  },
+  {
+    "index": 135,
+    "state": "Osttimor",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Indonesien"
+  },
+  {
+    "index": 136,
+    "state": "Pakistan",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Afghanistan, Volksrepublik China, Indien, Iran"
+  },
+  {
+    "index": 137,
+    "state": "Palästina",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Ägypten, Israel, Jordanien"
+  },
+  {
+    "index": 138,
+    "state": "Palau",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 139,
+    "state": "Panama",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Costa Rica, Kolumbien"
+  },
+  {
+    "index": 140,
+    "state": "Papua-Neuguinea",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Indonesien"
+  },
+  {
+    "index": 141,
+    "state": "Paraguay",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Argentinien, Bolivien, Brasilien"
+  },
+  {
+    "index": 142,
+    "state": "Peru",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Bolivien, Brasilien, Chile, Ecuador, Kolumbien"
+  },
+  {
+    "index": 143,
+    "state": "Polen",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Belarus, Deutschland, Litauen, Russland, Slowakei, Tschechien, Ukraine"
+  },
+  {
+    "index": 144,
+    "state": "Portugal",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Spanien"
+  },
+  {
+    "index": 145,
+    "state": "Ruanda",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Burundi, Demokratische Republik Kongo, Tansania, Uganda"
+  },
+  {
+    "index": 146,
+    "state": "Rumänien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Bulgarien, Moldau, Serbien, Ukraine, Ungarn"
+  },
+  {
+    "index": 147,
+    "state": "Russland",
+    "countRecognized": 14,
+    "countTotal": 16,
+    "neighborsAndNotes": "Europäische Nachbarn: Belarus, Estland, Finnland, Lettland, Litauen, Norwegen, Polen, Ukraine. Asiatische Nachbarn: Abchasien, Aserbaidschan, Volksrepublik China, Georgien, Kasachstan, Mongolei, Nordkorea, Südossetien"
+  },
+  {
+    "index": 148,
+    "state": "Salomonen",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 149,
+    "state": "Sambia",
+    "countRecognized": 8,
+    "countTotal": 8,
+    "neighborsAndNotes": "Angola, Botswana, Demokratische Republik Kongo, Malawi, Mosambik, Namibia, Simbabwe, Tansania"
+  },
+  {
+    "index": 150,
+    "state": "Samoa",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 151,
+    "state": "San Marino",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Italien"
+  },
+  {
+    "index": 152,
+    "state": "São Tomé und Príncipe",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 153,
+    "state": "Saudi-Arabien",
+    "countRecognized": 7,
+    "countTotal": 8,
+    "neighborsAndNotes": "Bahrain (durch die Brücke King Fahd Causeway), Irak, Jemen, Jordanien, Katar, Kuwait, Oman, Vereinigte Arabische Emirate"
+  },
+  {
+    "index": 154,
+    "state": "Schweden",
+    "countRecognized": 2,
+    "countTotal": 3,
+    "neighborsAndNotes": "Finnland, Norwegen, Brücke zu Dänemark"
+  },
+  {
+    "index": 155,
+    "state": "Schweiz",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Deutschland, Frankreich, Italien, Liechtenstein, Österreich"
+  },
+  {
+    "index": 156,
+    "state": "Senegal",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Gambia, Guinea, Guinea-Bissau, Mali, Mauretanien"
+  },
+  {
+    "index": 157,
+    "state": "Serbien",
+    "countRecognized": 7,
+    "countTotal": 8,
+    "neighborsAndNotes": "Bosnien und Herzegowina, Bulgarien, Kosovo, Kroatien, Montenegro, Nordmazedonien, Rumänien, Ungarn"
+  },
+  {
+    "index": 158,
+    "state": "Seychellen",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 159,
+    "state": "Sierra Leone",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Guinea, Liberia"
+  },
+  {
+    "index": 160,
+    "state": "Simbabwe",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Botswana, Mosambik, Sambia, Südafrika"
+  },
+  {
+    "index": 161,
+    "state": "Singapur",
+    "countRecognized": 0,
+    "countTotal": 1,
+    "neighborsAndNotes": "Malaysia (durch Damm Johor–Singapore Causeway und Brücke Malaysia-Singapore Second Link)"
+  },
+  {
+    "index": 162,
+    "state": "Slowakei",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Österreich, Polen, Tschechien, Ukraine, Ungarn"
+  },
+  {
+    "index": 163,
+    "state": "Slowenien",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Italien, Kroatien, Österreich, Ungarn"
+  },
+  {
+    "index": 164,
+    "state": "Somalia",
+    "countRecognized": 3,
+    "countTotal": 4,
+    "neighborsAndNotes": "Äthiopien, Dschibuti, Kenia, Somaliland"
+  },
+  {
+    "index": 165,
+    "state": "Somaliland",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Äthiopien, Dschibuti, Somalia"
+  },
+  {
+    "index": 166,
+    "state": "Spanien",
+    "countRecognized": 3,
+    "countTotal": 5,
+    "neighborsAndNotes": "Andorra, Frankreich, Portugal. Außerhalb Europas: Marokko (durch Ceuta und Melilla), Vereinigtes Königreich (durch Gibraltar)"
+  },
+  {
+    "index": 167,
+    "state": "Sri Lanka",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 168,
+    "state": "St. Kitts und Nevis",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 169,
+    "state": "St. Lucia",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 170,
+    "state": "St. Vincent und die Grenadinen",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 171,
+    "state": "Südafrika",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Botswana, Lesotho, Mosambik, Namibia, Simbabwe, Eswatini"
+  },
+  {
+    "index": 172,
+    "state": "Sudan",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Ägypten, Äthiopien, Eritrea, Libyen, Südsudan, Tschad, Zentralafrikanische Republik"
+  },
+  {
+    "index": 173,
+    "state": "Südossetien",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Georgien, Russland"
+  },
+  {
+    "index": 174,
+    "state": "Südsudan",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Äthiopien, Demokratische Republik Kongo, Kenia, Sudan, Uganda, Zentralafrikanische Republik"
+  },
+  {
+    "index": 175,
+    "state": "Suriname",
+    "countRecognized": 2,
+    "countTotal": 3,
+    "neighborsAndNotes": "Brasilien, Guyana, Frankreich (durch Französisch-Guayana)"
+  },
+  {
+    "index": 176,
+    "state": "Syrien",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Irak, Israel, Jordanien, Libanon, Türkei"
+  },
+  {
+    "index": 177,
+    "state": "Tadschikistan",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Afghanistan, Volksrepublik China, Kirgisistan, Usbekistan"
+  },
+  {
+    "index": 178,
+    "state": "Tansania",
+    "countRecognized": 8,
+    "countTotal": 8,
+    "neighborsAndNotes": "Burundi, Demokratische Republik Kongo, Kenia, Malawi, Mosambik, Sambia, Ruanda, Uganda"
+  },
+  {
+    "index": 179,
+    "state": "Thailand",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Kambodscha, Laos, Malaysia, Myanmar"
+  },
+  {
+    "index": 180,
+    "state": "Togo",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Benin, Burkina Faso, Ghana"
+  },
+  {
+    "index": 181,
+    "state": "Tonga",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 182,
+    "state": "Transnistrien",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Moldau, Ukraine"
+  },
+  {
+    "index": 183,
+    "state": "Trinidad und Tobago",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 184,
+    "state": "Tschad",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Kamerun, Libyen, Niger, Nigeria, Sudan, Zentralafrikanische Republik"
+  },
+  {
+    "index": 185,
+    "state": "Tschechien",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Deutschland, Österreich, Polen, Slowakei"
+  },
+  {
+    "index": 186,
+    "state": "Tunesien",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Algerien, Libyen"
+  },
+  {
+    "index": 187,
+    "state": "Türkei",
+    "countRecognized": 8,
+    "countTotal": 8,
+    "neighborsAndNotes": "Europäische Nachbarn: Bulgarien, Griechenland. Asiatische Nachbarn: Armenien, Aserbaidschan, Georgien, Irak, Iran, Syrien"
+  },
+  {
+    "index": 188,
+    "state": "Turkmenistan",
+    "countRecognized": 4,
+    "countTotal": 4,
+    "neighborsAndNotes": "Afghanistan, Iran, Kasachstan, Usbekistan"
+  },
+  {
+    "index": 189,
+    "state": "Tuvalu",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 190,
+    "state": "Uganda",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Kenia, Demokratische Republik Kongo, Ruanda, Südsudan, Tansania"
+  },
+  {
+    "index": 191,
+    "state": "Ukraine",
+    "countRecognized": 7,
+    "countTotal": 8,
+    "neighborsAndNotes": "Belarus, Moldau, Polen, Rumänien, Russland, Slowakei, Transnistrien, Ungarn"
+  },
+  {
+    "index": 192,
+    "state": "Ungarn",
+    "countRecognized": 7,
+    "countTotal": 7,
+    "neighborsAndNotes": "Kroatien, Österreich, Rumänien, Serbien, Slowakei, Slowenien, Ukraine"
+  },
+  {
+    "index": 193,
+    "state": "Uruguay",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Argentinien, Brasilien"
+  },
+  {
+    "index": 194,
+    "state": "Usbekistan",
+    "countRecognized": 5,
+    "countTotal": 5,
+    "neighborsAndNotes": "Afghanistan, Kasachstan, Kirgistan, Tadschikistan, Turkmenistan"
+  },
+  {
+    "index": 195,
+    "state": "Vanuatu",
+    "countRecognized": 0,
+    "countTotal": 0,
+    "neighborsAndNotes": "keine Landgrenze (Inselstaat)"
+  },
+  {
+    "index": 196,
+    "state": "Vatikanstadt",
+    "countRecognized": 1,
+    "countTotal": 1,
+    "neighborsAndNotes": "Italien"
+  },
+  {
+    "index": 197,
+    "state": "Venezuela",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Brasilien, Guyana, Kolumbien"
+  },
+  {
+    "index": 198,
+    "state": "Vereinigte Arabische Emirate",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Oman, Saudi-Arabien"
+  },
+  {
+    "index": 199,
+    "state": "Vereinigte Staaten",
+    "countRecognized": 2,
+    "countTotal": 2,
+    "neighborsAndNotes": "Kanada, Mexiko"
+  },
+  {
+    "index": 200,
+    "state": "Vereinigtes Königreich",
+    "countRecognized": 1,
+    "countTotal": 4,
+    "neighborsAndNotes": "Irland (durch Nordirland). Sonstige Grenzen: Frankreich (durch den Eurotunnel), Spanien (durch Gibraltar), Zypern (durch Akrotiri und Dekelia)"
+  },
+  {
+    "index": 201,
+    "state": "Vietnam",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Volksrepublik China, Kambodscha, Laos"
+  },
+  {
+    "index": 202,
+    "state": "Westsahara",
+    "countRecognized": 3,
+    "countTotal": 3,
+    "neighborsAndNotes": "Algerien, Marokko, Mauretanien"
+  },
+  {
+    "index": 203,
+    "state": "Zentralafrikanische Republik",
+    "countRecognized": 6,
+    "countTotal": 6,
+    "neighborsAndNotes": "Kamerun, Demokratische Republik Kongo, Republik Kongo, Sudan, Südsudan, Tschad"
+  },
+  {
+    "index": 204,
+    "state": "Zypern",
+    "countRecognized": 0,
+    "countTotal": 2,
+    "neighborsAndNotes": "Nordzypern. Sonstige Grenzen: Vereinigtes Königreich (durch Akrotiri und Dekelia)"
+  }
+]

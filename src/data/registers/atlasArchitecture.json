@@ -1,0 +1,125 @@
+{
+  "edition": "Edition 2026 · Daniel Pohl – DP Masterbook · Stand 26.11.2026 / 04.12.2026",
+  "pillars": [
+    {
+      "id": "pillar-1",
+      "roman": "PILLAR I",
+      "title": "Geography & Earth Zero Points",
+      "description": "Globale Koordinaten-, Höhen-, Geodäsie- und Zeitsysteme sowie definierte Null- und Fundamentalpunkte der Erde als einheitlicher räumlicher Bezugsrahmen.",
+      "metric": "50 Zero Points in 5 Kategorien"
+    },
+    {
+      "id": "pillar-2",
+      "roman": "PILLAR II",
+      "title": "Global Government Registry",
+      "description": "Aktuelle Staats- und Regierungschefs, Kabinette, Amtsantrittsdaten und völkerrechtliche Statusklassifikation aller souveränen Staaten und De-facto-Gebiete.",
+      "metric": "208 Regierungsdatensätze"
+    },
+    {
+      "id": "pillar-3",
+      "roman": "PILLAR III",
+      "title": "Diplomatic Atlas & Borders",
+      "description": "Vollständige Erfassung terrestrischer Staatsgrenzen, souveräner und faktischer Nachbarschaftsbeziehungen sowie geografischer Verflechtungen.",
+      "metric": "204 Grenzmatrix-Einträge"
+    },
+    {
+      "id": "pillar-4",
+      "roman": "PILLAR IV",
+      "title": "Global Infrastructure",
+      "description": "Kritische globale Verbindungsachsen, transkontinentale Energie-, Verkehrs- und Telekommunikationskorridore sowie maritime und geodätische Knotenpunkte.",
+      "metric": "Strukturelle Referenzarchitektur"
+    },
+    {
+      "id": "pillar-5",
+      "roman": "PILLAR V",
+      "title": "Innovation Ecosystem",
+      "description": "Wissenschaftliche Referenzsysteme (SI-Einheiten, IERS, GNSS/WGS 84), globale Forschungscluster und technologische Leistungsfähigkeit.",
+      "metric": "Wissenschafts- & Normenbasis"
+    },
+    {
+      "id": "pillar-6",
+      "roman": "PILLAR VI",
+      "title": "Digital Trust & Governance",
+      "description": "Eindeutige staatliche Identifikatoren (ISO 3166-1 Alpha-2/Alpha-3), Top-Level-Domains (ccTLD) und verifizierbare Registerstrukturen.",
+      "metric": "ISO- & TLD-Referenzierung"
+    }
+  ],
+  "planetEarth": {
+    "name": "Erde (Earth)",
+    "population2024": "8.083.000.000",
+    "surfaceAreaKm2": "510.072.000",
+    "landAreaWithoutAntarcticaKm2": "134.700.000",
+    "densityTotal": "15,8",
+    "densityWithoutAntarctica": "21,2"
+  },
+  "obergremiumPrinciple": {
+    "title": "Kein weltweites „Obergremium“ – Nationale Souveränität",
+    "body": "Nachrichtendienste unterliegen stets der nationalen Souveränität (Art. 4 Abs. 2 EUV). Auf nationaler Ebene bildet das gewählte Gesamtparlament das politisch-demokratische Obergremium; Verfassungsgerichte (z. B. BVerfG) sowie EGMR & EuGH ziehen verbindliche grundrechtliche Grenzen."
+  },
+  "germanFourPillars": {
+    "title": "Deutsche Vier-Säulen-Architektur (BND, BfV, MAD)",
+    "pillars": [
+      {
+        "step": "1",
+        "label": "Fundament",
+        "detail": "Plenum des Deutschen Bundestages."
+      },
+      {
+        "step": "2",
+        "label": "Politische Kontrolle",
+        "detail": "PKGr + Ständiger Bevollmächtigter."
+      },
+      {
+        "step": "3",
+        "label": "Vorab-Genehmigung",
+        "detail": "G 10-Kommission & UKRat (ab Jahresende 2026 gebündelt im UKRat)."
+      },
+      {
+        "step": "4",
+        "label": "Finanz- & Datenschutz",
+        "detail": "Vertrauensgremium, Bundesrechnungshof & BfDI."
+      }
+    ]
+  },
+  "internationalNetworks": [
+    {
+      "name": "DCAF (Geneva Centre for Security Sector Governance)",
+      "status": "Offizielles Portal",
+      "url": "https://www.dcaf.ch"
+    },
+    {
+      "name": "Venedig-Kommission (Europarat)",
+      "status": "Offizielles Portal",
+      "url": "https://www.venice.coe.int"
+    },
+    {
+      "name": "EDPS (Europäischer Datenschutzbeauftragter)",
+      "status": "Offizielles Portal",
+      "url": "https://www.edps.europa.eu"
+    },
+    {
+      "name": "EION / Interface (European Intelligence Oversight Network)",
+      "status": "Netzwerk",
+      "url": "https://www.interface-eu.org"
+    },
+    {
+      "name": "IPU Parline Open Data",
+      "status": "Open-Data API",
+      "url": "https://data.ipu.org"
+    },
+    {
+      "name": "data.europa.eu (Offizielles EU Open-Data-Portal)",
+      "status": "Open-Data Portal",
+      "url": "https://data.europa.eu"
+    }
+  ],
+  "governmentsLegend": [
+    "* / **: Kennzeichnungen beim Amtsantritt aus der zugrundeliegenden Wikipedia-Tabelle (z. B. Amtsantritt des Regierungschefs bzw. abweichendes oder geschätztes Datum der Kabinettsbildung).",
+    "[1] – [48]: Verweise auf die Einzelnachweise im ursprünglichen Wikipedia-Artikel (Liste der aktuellen Staatsregierungen).",
+    "Rotlinks (action=edit&redlink=1): Einträge, für die in der deutschsprachigen Wikipedia noch kein eigener Artikel existiert (z. B. Kabinett de la Espriella Otero, Kabinett Kulbergs II, Osama Hamada, Kabinett Fujimori, Laʻauli Leuatea Schmidt, Mwigulu Lameck Nchemba)."
+  ],
+  "bordersLegend": [
+    "Anzahl 1: Direkte Landgrenzen zu allgemein anerkannten Staaten.",
+    "Anzahl 2: Landgrenzen einschließlich teilweise anerkannter Staaten, De-facto-Regime oder Sonderverbindungen (z. B. Brücken/Tunnel)."
+  ]
+}

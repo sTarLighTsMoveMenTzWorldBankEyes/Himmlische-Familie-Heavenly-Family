@@ -1,0 +1,364 @@
+[
+  {
+    "rank": 1,
+    "country": "Spanien",
+    "iso": "ESP / ES · .es",
+    "masterbookId": 168,
+    "verifiedAt": "2026-12-04T08:25:35+01:00",
+    "government": "Kabinett Sánchez III (seit 2023-11*)",
+    "capitalAndStats": "Madrid · 48.800.000 Einw. · 505.370 km²",
+    "zeroPoints": "Höhen-Nullpunkt: Alicante (Nationale Höhenreferenz) · Kilometer-Nullpunkt: Kilómetro Cero, Puerta del Sol, Madrid · Referenzen: ETRS89 / EVRS / WGS84",
+    "borders": "3 (5) — Andorra, Frankreich, Portugal; außerhalb Europas: Marokko (Ceuta & Melilla), Vereinigtes Königreich (Gibraltar)",
+    "oversightBodies": [
+      {
+        "name": "Comisión de Control de los Créditos Destinados a Gastos Reservados (Comisión de Secretos Oficiales)",
+        "url": "https://www.congreso.es",
+        "httpStatus": "HTTP 403 (Portal aktiv/geschützt)",
+        "chair": "Francina Armengol (Präsidentin des Congreso de los Diputados; Vorsitz qua Amt, XV. Legislatur)",
+        "mandate": "Parlamentarische Kontrolle der geheimen Haushaltsmittel (Gastos Reservados) und CNI-Verschlusssachen; halbjährliche Rechenschaftspflicht der Minister für Verteidigung, Inneres & Äußeres in geheimer Sitzung (Ley 11/1995, Ley 11/2002)."
+      },
+      {
+        "name": "Control Judicial Previo del CNI (Tribunal Supremo – Sala Tercera)",
+        "url": "https://www.poderjudicial.es",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Pablo Lucas Murillo de la Cueva (Magistrado, 3. Kammer des Tribunal Supremo, vom CGPJ berufen)",
+        "mandate": "Exklusive richterliche Vorab-Genehmigung (Ley Orgánica 2/2002) aller operativen CNI-Eingriffe in Wohnung & Kommunikationsgeheimnis (Art. 18.2 & 18.3 Verfassung)."
+      },
+      {
+        "name": "Tribunal de Cuentas / IGAE",
+        "url": "https://www.tcu.es",
+        "httpStatus": "Verifiziert",
+        "chair": "Leitung des Spanischen Rechnungshofs / Generalstaatskontrolle",
+        "mandate": "Wirtschaftlichkeits- und Geheimschutz-Finanzkontrolle der CNI-Mittel."
+      }
+    ],
+    "partnerPortals": [
+      "CNI – Control Parlamentario",
+      "BOE Gesetzestexte",
+      "AEPD Datenschutz"
+    ],
+    "devApis": [
+      "Datos Abiertos Congreso",
+      "datos.gob.es (National API Portal)"
+    ]
+  },
+  {
+    "rank": 2,
+    "country": "Italien",
+    "iso": "ITA / IT · .it",
+    "masterbookId": 70,
+    "verifiedAt": "2026-12-04T08:25:04+01:00",
+    "government": "Kabinett Meloni (seit 2022-10)",
+    "capitalAndStats": "Rom · 59.000.000 Einw. · 301.340 km²",
+    "zeroPoints": "Geodätischer Fundamentalpunkt: Monte Mario, Rom · Höhen-Nullpunkt: Triest (hist. Höhenbezug) · Kilometer-Nullpunkt: Milliarium Aureum, Rom (historisch) · Sitz COPASIR: Palazzo San Macuto, Rom",
+    "borders": "6 (6) — Frankreich, Österreich, San Marino, Schweiz, Slowenien, Vatikanstadt",
+    "oversightBodies": [
+      {
+        "name": "COPASIR (Comitato parlamentare per la sicurezza della Repubblica)",
+        "url": "https://www.parlamento.it",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Lorenzo Guerini (PD; gewählt 06.12.2022, XIX. Legislatur; Vorsitz gesetzlich bei der Opposition)",
+        "mandate": "Bikamerale Parlamentskontrolle über DIS, AISE und AISI sowie das Staatsgeheimnis (Segreto di Stato, Gesetz Nr. 124/2007). Anhörungs-, Akteneinsichts- und Berichtsrechte an beide Kammern."
+      },
+      {
+        "name": "Garante per la protezione dei dati personali (Garante Privacy)",
+        "url": "https://www.garanteprivacy.it",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Pasquale Stanzione (Präsident seit 29.07.2020); Vizepräsidentin: Ginevra Cerrina Feroni",
+        "mandate": "Unabhängige Datenschutzaufsicht (DSGVO & Codice Privacy) inkl. Prüfkompetenzen bei Datenverarbeitungen im Sicherheits- und Nachrichtendienstbereich."
+      }
+    ],
+    "partnerPortals": [
+      "Sistema di Informazione (DIS/AISE/AISI)",
+      "Camera dei Deputati",
+      "Senato della Repubblica"
+    ],
+    "devApis": [
+      "dati.camera.it (Linked Open Data / SPARQL API)",
+      "dati.senato.it",
+      "dati.gov.it"
+    ]
+  },
+  {
+    "rank": 3,
+    "country": "Irland",
+    "iso": "IRL / IE · .ie",
+    "masterbookId": 67,
+    "verifiedAt": "2026-12-04T08:26:09+01:00",
+    "government": "Kabinett Martin II (seit 2025-01)",
+    "capitalAndStats": "Dublin · 5.500.000 Einw. · 70.273 km²",
+    "zeroPoints": "Hauptstadt: Dublin · Übergeordnete Referenzsysteme (DP Masterbook Sektion 2.5): ETRS89, EVRS, WGS84, ITRS/ITRF, UTC",
+    "borders": "1 (1) — Vereinigtes Königreich (durch Nordirland)",
+    "oversightBodies": [
+      {
+        "name": "Independent Examiner of Security Legislation",
+        "url": "https://www.independentexaminer.ie",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Mr. Justice George Birmingham (ehem. Präsident Court of Appeal; ernannt Okt. 2024)",
+        "mandate": "Geschaffen durch Policing, Security and Community Safety Act 2024. Unabhängige Aufsicht über Telekommunikationsüberwachung (Interception Act 1993), verdeckte Überwachung (Surveillance Act 2009) & Vorratsdatenspeicherung (Data Retention Act 2011); Jahresbericht an Taoiseach & Oireachtas."
+      },
+      {
+        "name": "Policing and Community Safety Authority (PCSA)",
+        "url": "https://www.pcsaireland.ie",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Dr. Elaine Byrne (Chairperson; errichtet am 02.04.2025)",
+        "mandate": "Nachfolgerin von Policing Authority & Garda Inspectorate; unabhängige Leistungs- und Governance-Aufsicht über An Garda Síochána."
+      },
+      {
+        "name": "Fiosrú – Office of the Police Ombudsman",
+        "url": "https://www.fiosru.ie",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Emily Logan (Police Ombudsman / Commissioner seit 02.04.2025)",
+        "mandate": "Nachfolgerin der GSOC; unabhängige Ermittlungs- und Beschwerdebehörde mit erweiterten Untersuchungsbefugnissen gegenüber An Garda Síochána."
+      },
+      {
+        "name": "Houses of the Oireachtas (Justiz- & Verteidigungsausschüsse)",
+        "url": "https://www.oireachtas.ie",
+        "httpStatus": "Verifiziert",
+        "chair": "Parlamentarische Ausschüsse (Dáil & Seanad)",
+        "mandate": "Gesetzgeberische und politische Aufsicht über Sicherheitsgesetze, Garda-Sicherheitsabteilungen und militärischen Nachrichtendienst (J2)."
+      }
+    ],
+    "partnerPortals": [
+      "Department of Justice (gov.ie)",
+      "Irish Statute Book",
+      "Data Protection Commission (DPC)"
+    ],
+    "devApis": [
+      "Oireachtas Open Data Portal",
+      "Oireachtas REST API (api.oireachtas.ie)",
+      "data.gov.ie"
+    ]
+  },
+  {
+    "rank": 4,
+    "country": "Schweiz",
+    "iso": "CHE / CH · .ch",
+    "masterbookId": 157,
+    "verifiedAt": "2026-12-04T08:25:42+01:00",
+    "government": "Bundesrat 2026 (seit 2026-01)",
+    "capitalAndStats": "Bern (de facto) · 9.000.000 Einw. · 41.277 km²",
+    "zeroPoints": "Geodätischer Fundamentalpunkt: Fundamentalstation Zimmerwald & Alte Sternwarte Bern (hist.) · Höhen-Nullpunkt: Repère Pierre du Niton (Genf, 373,60 m ü. M.)",
+    "borders": "5 (5) — Deutschland, Frankreich, Italien, Liechtenstein, Österreich",
+    "oversightBodies": [
+      {
+        "name": "Geschäftsprüfungsdelegation (GPDel) der Bundesversammlung",
+        "url": "https://www.parlament.ch/de/organe/delegationen/delegationen-aufsicht-gpdel",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Turnusmäßiges Präsidium (je 3 Mitglieder GPK National- & Ständerat; u. a. Petra Gössi FDP/SZ, zuvor Stefan Müller-Altermatt 2024/2025)",
+        "mandate": "Oberste parlamentarische Kontrolle über den Nachrichtendienst des Bundes (NDB), Staatsschutz und geheimes Staatshandeln. Absolute Informationsrechte (Amts-/Staatsgeheimnisse greifen nicht)."
+      },
+      {
+        "name": "Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND)",
+        "url": "https://www.ab-nd.admin.ch",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Prisca Fischer (Leiterin seit 01.07.2022, vom Bundesrat gewählt)",
+        "mandate": "Fachlich unabhängige, weisungsungebundene Bundesbehörde (administrativ beim VBS); prüft NDB, MND und kantonale Vollzugsbehörden auf Rechtmäßigkeit, Zweckmäßigkeit und Wirksamkeit (NDG)."
+      },
+      {
+        "name": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)",
+        "url": "https://www.edoeb.admin.ch",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Adrian Lobsiger (wiedergewählt 2024–2027)",
+        "mandate": "Unabhängige Aufsicht über Datenschutz und Öffentlichkeitsprinzip im Bund inkl. Sicherheitsbereich."
+      }
+    ],
+    "partnerPortals": [
+      "Bundesversammlung (parlament.ch)",
+      "Bundesverwaltung (admin.ch)",
+      "Bundesverwaltungsgericht (NDG-Genehmigungen)"
+    ],
+    "devApis": [
+      "Parlament.ch Webservices / OpenAPI (ws.parl.ch)",
+      "opendata.swiss"
+    ]
+  },
+  {
+    "rank": 5,
+    "country": "Schweden",
+    "iso": "SWE / SE · .se",
+    "masterbookId": 156,
+    "verifiedAt": "2026-12-04T08:25:14+01:00",
+    "government": "Kabinett Kristersson (seit 2022-10)",
+    "capitalAndStats": "Stockholm · 10.600.000 Einw. · 450.295 km²",
+    "zeroPoints": "Hauptstadt: Stockholm · Übergeordnete Referenzsysteme (DP Masterbook Sektion 2.5): ETRS89, EVRS, WGS84, ITRS/ITRF, UTC",
+    "borders": "2 (3) — Finnland, Norwegen, Brücke zu Dänemark (Öresundbrücke)",
+    "oversightBodies": [
+      {
+        "name": "SIUN (Statens inspektion för försvarsunderrättelseverksamheten)",
+        "url": "https://www.siun.se",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Monika Sörbom (Ordförande / Vorsitzende, Hovrättslagman)",
+        "mandate": "Staatliche Kontrollbehörde für militärische/technische Auslandsaufklärung (FRA, MUST/Försvarsmakten, FMV, FOI). Verwaltet technische Leitungszugänge und kann rechtswidrige Signalaufklärung sofort stoppen."
+      },
+      {
+        "name": "MSI (Myndigheten för säkerhet och integritetsskydd, bis März 2026 SIN)",
+        "url": "https://www.msi.se",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Catharina Espmark (Behördenleiterin seit März 2026) & Cecilia Klerbro (Ordförande för nämnden)",
+        "mandate": "Aufsicht über geheime Zwangsmaßnahmen (hemliga tvångsmedel), Schutzidentitäten und Datenverarbeitung bei Polizei & SÄPO; Prüfungsrecht auf Bürgerantrag."
+      },
+      {
+        "name": "Försvarsunderrättelsedomstolen (Sondergericht)",
+        "url": "https://www.undom.se",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Daniel Ström (Ordförande / Gerichtspräsident)",
+        "mandate": "Unabhängiges Spezialgericht für die richterliche Vorab-Genehmigung jeglicher Signalaufklärung (signalspaning) der FRA."
+      },
+      {
+        "name": "Sveriges Riksdag (Försvarsutskottet & Justitieutskottet)",
+        "url": "https://www.riksdagen.se",
+        "httpStatus": "Verifiziert",
+        "chair": "Parlamentarische Fachausschüsse des Reichstags",
+        "mandate": "Parlamentarische Gesetzgebungs- und Haushaltskontrolle über Verteidigung, SÄPO und Nachrichtendienste."
+      }
+    ],
+    "partnerPortals": [
+      "Regeringskansliet (regeringen.se)",
+      "IMY Datenschutzbehörde"
+    ],
+    "devApis": [
+      "Riksdagens öppna data & REST API (data.riksdagen.se)",
+      "API-Dokumentation",
+      "dataportal.se"
+    ]
+  },
+  {
+    "rank": 6,
+    "country": "Dänemark",
+    "iso": "DNK / DK · .dk",
+    "masterbookId": 37,
+    "verifiedAt": "2026-12-04T08:25:50+01:00",
+    "government": "Kabinett Frederiksen II (seit 2022-12)",
+    "capitalAndStats": "Kopenhagen · 6.000.000 (54.227 FO / 56.562 GL) Einw. · 43.094 km² Festland (2.210.573 km² insg.)",
+    "zeroPoints": "Hauptstadt: Kopenhagen (Königreich inkl. Färöer & Grönland) · Übergeordnete Referenzsysteme (Sektion 2.5): ETRS89, EVRS, WGS84, ITRS/ITRF, UTC",
+    "borders": "1 (3) — Deutschland, Brücke zu Schweden, Kanada (durch Grönlands Hans-Insel)",
+    "oversightBodies": [
+      {
+        "name": "Tilsynet med Efterretningstjenesterne (TET)",
+        "url": "https://www.tet.dk",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Lars Bay Larsen (Formand seit Feb. 2025; ehem. Oberster Richter & ehem. EuGH-Vizepräsident)",
+        "mandate": "Unabhängiges, gerichtsähnliches Kontrollorgan für PET (Inland) & FE (Ausland/Militär). Prüft Datenverarbeitung & -weitergabe; seit Reform Jan. 2025 zusätzlich nachträgliche Rechtmäßigkeitskontrolle operativer PET-Aufgaben & Sonderuntersuchungen."
+      },
+      {
+        "name": "Udvalget vedrørende Efterretningstjenesterne (Kontroludvalget, Folketinget)",
+        "url": "https://www.ft.dk",
+        "httpStatus": "HTTP 403 (Portal aktiv/geschützt)",
+        "chair": "Wählt Vorsitz intern (streng vertraulich; Mitglieder gem. ft.dk u. a. Lea Wermelin, Astrid Carøe, Troels Lund Poulsen, Alex Ahrendtsen, Carsten Bach, Morten E.G. Brautsch, Marcus Knuth, Eva Flyvholm, Jens Henrik Thulesen Dahl, Stinus Lindgreen)",
+        "mandate": "Parlamentarischer Kontrollausschuss des Folketinget für PET und FE. Erhält Richtlinien, Budgets und TET-Jahresberichte; kann TET mit Sonderprüfungen beauftragen."
+      }
+    ],
+    "partnerPortals": [
+      "Justitsministeriet",
+      "PET – Tilsyn og kontrol",
+      "FE – Forsvarets Efterretningstjeneste"
+    ],
+    "devApis": [
+      "Folketingets Åbne Data – OData v3 API (oda.ft.dk)",
+      "opendata.dk"
+    ]
+  },
+  {
+    "rank": 7,
+    "country": "Portugal",
+    "iso": "PRT / PT · .pt",
+    "masterbookId": 146,
+    "verifiedAt": "2026-12-04T08:25:52+01:00",
+    "government": "Kabinett Montenegro II (seit 2025-06)",
+    "capitalAndStats": "Lissabon · 10.700.000 Einw. · 92.090 km²",
+    "zeroPoints": "Hauptstadt: Lissabon · Nationaler Kilometer-Nullpunkt: Kilometer Zero der N2, Chaves · Referenzen: ETRS89 / EVRS / WGS84",
+    "borders": "1 (1) — Spanien",
+    "oversightBodies": [
+      {
+        "name": "CFSIRP (Conselho de Fiscalização do Sistema de Informações da República Portuguesa)",
+        "url": "https://www.cfsirp.pt",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Prof.ª Doutora Maria Constança Dias Urbano de Sousa (Presidente, gewählt April 2022 mit 2/3-Mehrheit; weitere Mitglieder: Mário Belo Morgado, Joaquim Carlos Vasconcelos da Ponte)",
+        "mandate": "Unabhängiger, vom Parlament gewählter Aufsichtsrat über SIRP (SIS Inland & SIED Ausland). Inspektions-, Anhörungs- und Grundrechtskontrolle mit direkter Berichtspflicht an die Assembleia da República."
+      },
+      {
+        "name": "CFDSIRP (Comissão de Fiscalização de Dados do SIRP)",
+        "url": "https://www.ministeriopublico.pt",
+        "httpStatus": "Verifiziert",
+        "chair": "Paulo Morgado de Carvalho (Presidente; Vice-Procurador-Geral da República; weitere Mitglieder: José Santos Pais, José António Góis)",
+        "mandate": "Staatsanwaltschaftliche Spezialkommission zur Kontrolle der Datenzentren von SIS & SIED sowie Telekommunikations- und Internetdatenzugriffen; Meldepflicht an CFSIRP."
+      }
+    ],
+    "partnerPortals": [
+      "Assembleia da República",
+      "SIRP – Sistema de Informações",
+      "CNPD Datenschutz"
+    ],
+    "devApis": [
+      "Assembleia da República – Dados Abertos (XML/JSON)",
+      "dados.gov.pt (Nationales Open-Data- & API-Portal)"
+    ]
+  },
+  {
+    "rank": 8,
+    "country": "Deutschland",
+    "iso": "DEU / DE · .de",
+    "masterbookId": 38,
+    "verifiedAt": "2026-12-04T08:26:07+01:00",
+    "government": "Kabinett Merz (seit 2025-05)",
+    "capitalAndStats": "Berlin · 84.900.000 Einw. · 357.022 km²",
+    "zeroPoints": "Geodätischer Fundamentalpunkt: Rauenberg, Berlin · Höhen-Nullpunkt: Normal Amsterdams Peil (NAP, Amsterdam) · Hauptstadt: Berlin",
+    "borders": "9 (9) — Belgien, Dänemark, Frankreich, Luxemburg, Niederlande, Österreich, Polen, Schweiz, Tschechien",
+    "oversightBodies": [
+      {
+        "name": "Parlamentarisches Kontrollgremium (PKGr) – 21. Wahlperiode",
+        "url": "https://www.bundestag.de/ausschuesse/weitere_gremien/parlamentarisches_kontrollgremium",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Marc Henrichmann (CDU/CSU; gewählt 26.06.2025); Stellv.: Dr. Konstantin von Notz (Grüne)",
+        "mandate": "Zentrales politisches Aufsichtsorgan des Bundestages über BND, BfV und MAD (PKGrG). Prüft allgemeine Tätigkeit, Vorgänge besonderer Bedeutung & Unterrichtungspflichten der Bundesregierung."
+      },
+      {
+        "name": "Ständiger Bevollmächtigter des PKGr",
+        "url": "https://www.bundestag.de/ausschuesse/weitere_gremien/parlamentarisches_kontrollgremium",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Matthias Bartke (Ministerialdirektor seit 06.04.2022)",
+        "mandate": "Gesetzliches Hilfsorgan des PKGr mit eigenem Fachstab; führt Aktenprüfungen, Befragungen und Liegenschaftsinspektionen durch."
+      },
+      {
+        "name": "Unabhängiger Kontrollrat (UKRat)",
+        "url": "https://www.ukrat.de",
+        "httpStatus": "Verifiziert",
+        "chair": "Josef Hoch (Präsident seit Juni 2021)",
+        "mandate": "Oberste Bundesbehörde (Bundesrichter). Vorab-Genehmigung & technische Inspektion der Ausland-Ausland-Fernmeldeaufklärung des BND; übernimmt gem. Bundestagsbeschluss Nov. 2026 ab Jahreswechsel 2026/2027 zusätzlich die Aufgaben der G 10-Kommission."
+      },
+      {
+        "name": "G 10-Kommission des Bundestages (Übergang bis Ende 2026)",
+        "url": "https://www.bundestag.de/ausschuesse/weitere_gremien/g10_kommission",
+        "httpStatus": "HTTP 200 OK",
+        "chair": "Zuletzt u. a. Christian Flisek (Vorsitzender)",
+        "mandate": "Unabhängige Vorab-Genehmigung individueller Eingriffe in Art. 10 GG durch BND, BfV und MAD (Überführung in UKRat beschlossen Nov. 2026)."
+      },
+      {
+        "name": "Vertrauensgremium (§ 10a Abs. 2 BHO)",
+        "url": "https://www.bundestag.de/ausschuesse/weitere_gremien/vertrauensgremium",
+        "httpStatus": "Verifiziert",
+        "chair": "Neubesetzt in 21. WP (u. a. Florian Oßner)",
+        "mandate": "Beratung und verbindliche Bewilligung der geheimen Wirtschaftspläne (Budgets) von BND, BfV und MAD."
+      },
+      {
+        "name": "BfDI (Bundesbeauftragter für den Datenschutz und die Informationsfreiheit)",
+        "url": "https://www.bfdi.bund.de",
+        "httpStatus": "Verifiziert",
+        "chair": "Prof. Dr. Moritz Hennemann (gewählt 25.06.2026, Amtsantritt 01.10.2026 als Nachfolger von Prof. Dr. Louisa Specht-Riemenschneider)",
+        "mandate": "Unabhängige Datenschutzaufsicht über BND, BfV, MAD und Bundessicherheitsbehörden."
+      }
+    ],
+    "partnerPortals": [
+      "Deutscher Bundestag",
+      "Gesetze im Internet",
+      "Bundesrechnungshof",
+      "Bundesverfassungsgericht"
+    ],
+    "devApis": [
+      "DIP Parlamentsmaterialien REST API & OpenAPI",
+      "Bundestag Open Data",
+      "GovData.de"
+    ]
+  }
+]

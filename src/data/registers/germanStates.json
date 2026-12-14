@@ -1,0 +1,130 @@
+[
+  {
+    "index": 1,
+    "bundesland": "Baden-Württemberg",
+    "oversightBodies": "Parlamentarisches Kontrollgremium & G 10-Kommission + Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "LfV Baden-Württemberg",
+    "portalDomain": "www.landtag-bw.de",
+    "portalUrl": "https://www.landtag-bw.de"
+  },
+  {
+    "index": 2,
+    "bundesland": "Bayern",
+    "oversightBodies": "Parlamentarisches Kontrollgremium & G 10-Kommission + Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "BayLfV",
+    "portalDomain": "www.bayern.landtag.de",
+    "portalUrl": "https://www.bayern.landtag.de"
+  },
+  {
+    "index": 3,
+    "bundesland": "Berlin",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ Verfassungsschutz Berlin",
+    "portalDomain": "www.parlament-berlin.de",
+    "portalUrl": "https://www.parlament-berlin.de"
+  },
+  {
+    "index": 4,
+    "bundesland": "Brandenburg",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ Verfassungsschutz Brandenburg",
+    "portalDomain": "www.landtag.brandenburg.de",
+    "portalUrl": "https://www.landtag.brandenburg.de"
+  },
+  {
+    "index": 5,
+    "bundesland": "Bremen",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ LfV Bremen",
+    "portalDomain": "www.bremische-buergerschaft.de",
+    "portalUrl": "https://www.bremische-buergerschaft.de"
+  },
+  {
+    "index": 6,
+    "bundesland": "Hamburg",
+    "oversightBodies": "Parlamentarischer Kontrollausschuss & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ LfV Hamburg",
+    "portalDomain": "www.hamburgische-buergerschaft.de",
+    "portalUrl": "https://www.hamburgische-buergerschaft.de"
+  },
+  {
+    "index": 7,
+    "bundesland": "Hessen",
+    "oversightBodies": "Parlamentarische Kontrollkommission (PKK) & G 10- Kommission + Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "LfV Hessen",
+    "portalDomain": "hessischer-landtag.de",
+    "portalUrl": "https://hessischer-landtag.de"
+  },
+  {
+    "index": 8,
+    "bundesland": "Mecklenburg-Vorpommer",
+    "oversightBodies": "n Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ Verfassungsschutz MV",
+    "portalDomain": "www.landtag-mv.de",
+    "portalUrl": "https://www.landtag-mv.de"
+  },
+  {
+    "index": 9,
+    "bundesland": "Niedersachsen",
+    "oversightBodies": "Parlamentarisches Kontrollgremium & G 10-Kommission + Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "Verfassungsschutz Niedersachsen",
+    "portalDomain": "www.landtag-niedersachsen.de",
+    "portalUrl": "https://www.landtag-niedersachsen.de"
+  },
+  {
+    "index": 10,
+    "bundesland": "Nordrhein-Westfalen",
+    "oversightBodies": "Parlamentarisches Kontrollgremium & G 10-Kommission + Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "Verfassungsschutz NRW",
+    "portalDomain": "www.landtag.nrw.de",
+    "portalUrl": "https://www.landtag.nrw.de"
+  },
+  {
+    "index": 11,
+    "bundesland": "Rheinland-Pfalz",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ Verfassungsschutz RLP",
+    "portalDomain": "landtag-rlp.de",
+    "portalUrl": "https://landtag-rlp.de"
+  },
+  {
+    "index": 12,
+    "bundesland": "Saarland",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ LfV Saarland",
+    "portalDomain": "www.landtag-saar.de",
+    "portalUrl": "https://www.landtag-saar.de"
+  },
+  {
+    "index": 13,
+    "bundesland": "Sachsen",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ LfV Sachsen",
+    "portalDomain": "www.landtag.sachsen.de",
+    "portalUrl": "https://www.landtag.sachsen.de"
+  },
+  {
+    "index": 14,
+    "bundesland": "Sachsen-Anhalt",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ Verfassungsschutz Sachsen-Anhalt",
+    "portalDomain": "www.landtag.sachsen-anhalt.de",
+    "portalUrl": "https://www.landtag.sachsen-anhalt.de"
+  },
+  {
+    "index": 15,
+    "bundesland": "Schleswig-Holstein",
+    "oversightBodies": "Parlamentarisches Kontrollgremium & G 10-Kommission + Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "Verfassungsschutz SH",
+    "portalDomain": "www.landtag.ltsh.de",
+    "portalUrl": "https://www.landtag.ltsh.de"
+  },
+  {
+    "index": 16,
+    "bundesland": "Thüringen",
+    "oversightBodies": "Parlamentarische Kontrollkommission & G 10-Kommission Landesdatenschutzbeauftragte(r)",
+    "supervisedService": "+ AfV Thüringen",
+    "portalDomain": "www.thueringer-landtag.de",
+    "portalUrl": "https://www.thueringer-landtag.de"
+  }
+]

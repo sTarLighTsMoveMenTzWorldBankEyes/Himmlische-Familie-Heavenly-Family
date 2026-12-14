@@ -1,0 +1,1058 @@
+[
+  {
+    "id": 1,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Vertrauensgremium des Haushaltsausschusses",
+    "countryRegion": "Deutschland",
+    "mandate": "Bewilligt und prüft die geheimen Wirtschaftspläne (Budgets) von BND, BfV und MAD."
+  },
+  {
+    "id": 2,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Gremium nach Artikel 13 Absatz 6 Grundgesetz",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert die akustische Wohnraumüberwachung („Großer Lauschangriff“) zur Strafverfolgung."
+  },
+  {
+    "id": 3,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Gremium nach § 23c Absatz 8 Zollfahndungsdienstgesetz (ZFdG)",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht besondere Überwachungsmaßnahmen (z. B. Telekommunikationsüberwachung) des Zollkriminalamtes."
+  },
+  {
+    "id": 4,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Unabhängiger Kontrollrat (UKRat)",
+    "countryRegion": "Deutschland",
+    "mandate": "Keine Parlamentskommission im engeren Sinne, aber eine oberste Bundesbehörde mit gerichtsähnlicher Unabhängigkeit, die speziell die technische Ausland-Ausland-Fernmeldeaufklärung des BND kontrolliert."
+  },
+  {
+    "id": 5,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Bundesbeauftragter für den Datenschutz und die Informationsfreiheit (BfDI)",
+    "countryRegion": "Deutschland",
+    "mandate": "Besitzt spezielle gesetzliche Kontrollbefugnisse für die Datenverarbeitung bei den Nachrichtendiensten und Sicherheitsbehörden des Bundes."
+  },
+  {
+    "id": 6,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Wehrbeauftragter des Deutschen Bundestages",
+    "countryRegion": "Deutschland",
+    "mandate": "Hilfsorgan des Bundestages zur parlamentarischen Kontrolle der Streitkräfte (inklusive Schnittstellen zum Militärischen Abschirmdienst)."
+  },
+  {
+    "id": 7,
+    "category": "1. Weitere Kontrollgremien des Deutschen Bundestages & Bundes",
+    "categoryRaw": "1. Weitere Kontrollgremien des Deutschen B",
+    "name": "Untersuchungsausschüsse des Deutschen Bundestages",
+    "countryRegion": "Deutschland",
+    "mandate": "Werden anlassbezogen eingesetzt (z. B. NSA- oder NSU- Untersuchungsausschuss) und dürfen ebenfalls in geheimer Sitzung tagen und Verschlusssachen prüfen."
+  },
+  {
+    "id": 8,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarisches Kontrollgremium des Landtags Nordrhein-Westfalen",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert den Verfassungsschutz NRW."
+  },
+  {
+    "id": 9,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarisches Kontrollgremium des Bayerischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht das Bayerische Landesamt für Verfassungsschutz."
+  },
+  {
+    "id": 10,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarisches Kontrollgremium des Landtags von Baden-Württemberg",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert das Landesamt für Verfassungsschutz Baden- Württemberg."
+  },
+  {
+    "id": 11,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission (PKK) des Hessischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht das Landesamt für Verfassungsschutz Hessen."
+  },
+  {
+    "id": 12,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarisches Kontrollgremium des Niedersächsischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert den Verfassungsschutz Niedersachsen."
+  },
+  {
+    "id": 13,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Abgeordnetenhauses von Berlin",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht den Berliner Verfassungsschutz."
+  },
+  {
+    "id": 14,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarischer Kontrollausschuss der Hamburgischen Bürgerschaft",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert das Landesamt für Verfassungsschutz Hamburg."
+  },
+  {
+    "id": 15,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Sächsischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht das Landesamt für Verfassungsschutz Sachsen."
+  },
+  {
+    "id": 16,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Landtags Rheinland-Pfalz",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert den Verfassungsschutz Rheinland-Pfalz."
+  },
+  {
+    "id": 17,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarisches Kontrollgremium des Schleswig-Holsteinischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht den Verfassungsschutz in Schleswig-Holstein."
+  },
+  {
+    "id": 18,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Landtags Brandenburg",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert den Verfassungsschutz Brandenburg."
+  },
+  {
+    "id": 19,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Thüringer Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht das Amt für Verfassungsschutz Thüringen."
+  },
+  {
+    "id": 20,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Landtags von Sachsen-Anhalt",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert den Verfassungsschutz Sachsen-Anhalt."
+  },
+  {
+    "id": 21,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Landtags Mecklenburg-Vorpommern",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht den Verfassungsschutz Mecklenburg-Vorpommern."
+  },
+  {
+    "id": 22,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission der Bremischen Bürgerschaft",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert das Landesamt für Verfassungsschutz Bremen."
+  },
+  {
+    "id": 23,
+    "category": "2. Parlamentarische Kontrollgremien der Bu",
+    "categoryRaw": "2. Parlamentarische Kontrollgremien der Bu",
+    "name": "Parlamentarische Kontrollkommission des Landtags des Saarlandes",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht den saarländischen Verfassungsschutz."
+  },
+  {
+    "id": 24,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Intelligence and Security Committee of Parliament (ISC)",
+    "countryRegion": "Großbritannien",
+    "mandate": "Parlamentarisches Gremium zur Kontrolle von MI5, MI6 und GCHQ."
+  },
+  {
+    "id": 25,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Senate Select Committee on Intelligence (SSCI)",
+    "countryRegion": "USA",
+    "mandate": "Kontrollausschuss des US-Senats für CIA, NSA und die gesamte US- Intelligence-Community."
+  },
+  {
+    "id": 26,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "House Permanent Select Committee on Intelligence (HPSCI)",
+    "countryRegion": "USA",
+    "mandate": "Das entsprechende Kontrollgremium des US-Repräsentantenhauses."
+  },
+  {
+    "id": 27,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Délégation parlementaire au renseignement (DPR)",
+    "countryRegion": "Frankreich",
+    "mandate": "Gemeinsames Kontrollgremium der französischen Nationalversammlung und des Senats für DGSE und DGSI."
+  },
+  {
+    "id": 28,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Commission nationale de contrôle des techniques de renseignement (CNCTR)",
+    "countryRegion": "Frankreich",
+    "mandate": "Französisches Pendant zur G 10-Kommission für die Genehmigung und Kontrolle von Überwachungsmaßnahmen."
+  },
+  {
+    "id": 29,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Geschäftsprüfungsdelegation (GPDel)",
+    "countryRegion": "Schweiz",
+    "mandate": "Parlamentarische Oberaufsicht der Schweizer Bundesversammlung über den Nachrichtendienst des Bundes (NDB)."
+  },
+  {
+    "id": 30,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB- ND)",
+    "countryRegion": "Schweiz",
+    "mandate": "Spezielle Kontrollinstanz für die Rechtmäßigkeit der Arbeit des Schweizer Nachrichtendienstes."
+  },
+  {
+    "id": 31,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten",
+    "countryRegion": "Österreich",
+    "mandate": "Kontrolliert im österreichischen Nationalrat die Direktion Staatsschutz und Nachrichtendienst (DSN)."
+  },
+  {
+    "id": 32,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Rechtsschutzbeauftragter beim Bundesministerium für Inneres",
+    "countryRegion": "Österreich",
+    "mandate": "Genehmigt und kontrolliert verdeckte Ermittlungen und Überwachungsmaßnahmen (vergleichbar mit der G 10-Kommission)."
+  },
+  {
+    "id": 33,
+    "category": "3. Internationale & Europäische Pendants (",
+    "categoryRaw": "3. Internationale & Europäische Pendants (",
+    "name": "Commissie van Toezicht op de Inlichtingen- en Veiligheidsdiensten (CTIVD)",
+    "countryRegion": "Niederlande",
+    "mandate": "Unabhängige Kontrollkommission für die niederländischen Dienste AIVD und MIVD."
+  },
+  {
+    "id": 34,
+    "category": "Spezialisierte deutsche & europäische Kontrollinstanzen",
+    "categoryRaw": "1. Spezialisierte deutsche & europäische K",
+    "name": "Gemeinsamer Ausschuss (Deutscher Bundestag & Bundesrat)",
+    "countryRegion": "Deutschland",
+    "mandate": "Notparlament für den Spannungs- und Verteidigungsfall, das in geheimen Sitzungen tagt und über die Sicherheitslage unterrichtet wird."
+  },
+  {
+    "id": 35,
+    "category": "Spezialisierte deutsche & europäische Kontrollinstanzen",
+    "categoryRaw": "1. Spezialisierte deutsche & europäische K",
+    "name": "Beauftragter für den Datenschutz beim Bundesnachrichtendienst",
+    "countryRegion": "Deutschland",
+    "mandate": "Dienstinterne, weisungsunabhängige Kontrollinstanz für den Datenschutz innerhalb des BND (analog auch bei BfV und MAD eingerichtet)."
+  },
+  {
+    "id": 36,
+    "category": "Spezialisierte deutsche & europäische Kontrollinstanzen",
+    "categoryRaw": "1. Spezialisierte deutsche & europäische K",
+    "name": "Zentrale Stelle für Informationstechnik im Sicherheitsbereich (ZITiS)",
+    "countryRegion": "Beirat",
+    "mandate": "Begleitet die Behörde, die für Sicherheits- und Ermittlungsbehörden (inklusive Verfassungsschutz) Überwachungs- und Entschlüsselungstechnik entwickelt."
+  },
+  {
+    "id": 37,
+    "category": "Spezialisierte deutsche & europäische Kontrollinstanzen",
+    "categoryRaw": "1. Spezialisierte deutsche & europäische K",
+    "name": "Gemeinsame Parlamentarische Kontrollgruppe (JPSG) für Europol",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert gemeinsam aus Abgeordneten des EU-Parlaments und der nationalen Parlamente die Arbeit der europäischen Polizeibehörde Europol."
+  },
+  {
+    "id": 38,
+    "category": "Spezialisierte deutsche & europäische Kontrollinstanzen",
+    "categoryRaw": "1. Spezialisierte deutsche & europäische K",
+    "name": "Europäischer Datenschutzbeauftragter (EDSB)",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht unter anderem die Datenverarbeitung von EU- Sicherheitsagenturen (wie Europol, Eurojust oder dem EU- Lagezentrum INTCEN)."
+  },
+  {
+    "id": 39,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Ständiges Komitee I (Comité R / Vast Comité I)",
+    "countryRegion": "Belgien",
+    "mandate": "Eines der bekanntesten unabhängigen Kontrollorgane Europas; überwacht im Auftrag des belgischen Parlaments die Dienste VSSE und ADIV."
+  },
+  {
+    "id": 40,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "COPASIR (Comitato parlamentare per la sicurezza della Repubblica)",
+    "countryRegion": "Italien",
+    "mandate": "Parlamentarisches Komitee beider Kammern zur Kontrolle der italienischen Dienste AISE und AISI."
+  },
+  {
+    "id": 41,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Comisión de Control de los Créditos Destinados a Gastos Reservados",
+    "countryRegion": "Spanien",
+    "mandate": "Kontrollkommission des spanischen Kongresses für die geheimen Fonds und den Nachrichtendienst CNI."
+  },
+  {
+    "id": 42,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Kommission für die Kontrolle der Geheimdienste (Komisja do Spraw Służb Specjalnych)",
+    "countryRegion": "Polen",
+    "mandate": "Parlamentarisches Gremium des Sejm zur Überwachung von ABW, AW, SKW und SWW."
+  },
+  {
+    "id": 43,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Kontroludvalget (Parlamentarischer Kontrollausschuss)",
+    "countryRegion": "Dänemark",
+    "mandate": "Kontrolliert im dänischen Folketing die Nachrichtendienste PET (Inland) und FE (Ausland)."
+  },
+  {
+    "id": 44,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "EOS-Kommission (Stortingets kontrollutvalg for etterretnings-, overvåkings- og sikkerhetstjeneste)",
+    "countryRegion": "Norwegen",
+    "mandate": "Unabhängiges parlamentarisches Kontrollgremium für die norwegischen Dienste (PST, E-tjenesten, NSM)."
+  },
+  {
+    "id": 45,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Försvarsutskottet & Justitieutskottet (Kontrollfunktion) / SIN",
+    "countryRegion": "Schweden",
+    "mandate": "In Schweden übernehmen Parlamentsausschüsse sowie die Statens inspektion för försvarsunderrättelseverksamheten (SIUN) die Kontrolle von SÄPO und FRA."
+  },
+  {
+    "id": 46,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Tiedusteluvalvontavaliokunta (Ausschuss für Nachrichtendienstaufsicht)",
+    "countryRegion": "Finnland",
+    "mandate": "Kontrolliert im finnischen Parlament den Sicherheitsdienst SUPO sowie den militärischen Nachrichtendienst."
+  },
+  {
+    "id": 47,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Conselho de Fiscalização do Sistema de Informações da República Portuguesa (CFSIRP)",
+    "countryRegion": "Portugal",
+    "mandate": "Vom Parlament gewählter Aufsichtsrat für die portugiesischen Nachrichtendienste SIS und SIED."
+  },
+  {
+    "id": 48,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "KNOV (Komise pro kontrolu činnosti Bezpečnostní informační služby)",
+    "countryRegion": "Tschechien",
+    "mandate": "Kontrollkommission des tschechischen Abgeordnetenhauses für den Inlandsgeheimdienst BIS (ergänzt durch eigene Kommissionen für VZ und ÚZSI)."
+  },
+  {
+    "id": 49,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Ausschuss für nationale Sicherheit (Nemzetbiztonsági bizottság)",
+    "countryRegion": "Ungarn",
+    "mandate": "Parlamentarisches Gremium zur Kontrolle der ungarischen Nachrichtendienste."
+  },
+  {
+    "id": 50,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Ständiger Ausschuss für die Kontrolle der Nachrichtendienste (KNOVS)",
+    "countryRegion": "Slowenien",
+    "mandate": "Kontrolliert in der slowenischen Staatsversammlung den Dienst SOVA."
+  },
+  {
+    "id": 51,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Ausschuss für innere Angelegenheiten und nationale Sicherheit",
+    "countryRegion": "Kroatien",
+    "mandate": "Parlamentarische Aufsichtsinstanz für den kroatischen Sicherheitsund Nachrichtendienst SOA."
+  },
+  {
+    "id": 52,
+    "category": "2. Weitere nationale Parlamentsgremien in",
+    "categoryRaw": "2. Weitere nationale Parlamentsgremien in",
+    "name": "Sonderausschuss für die Kontrolle der Sicherheitsbehörden",
+    "countryRegion": "Estland",
+    "mandate": "Kontrolliert im estnischen Riigikogu den Sicherheitsdienst KaPo und den Auslandsdienst Välisluureamet."
+  },
+  {
+    "id": 53,
+    "category": "3. Richterliche & unabhängige Genehmigungs",
+    "categoryRaw": "3. Richterliche & unabhängige Genehmigungs",
+    "name": "Investigatory Powers Commissioner's Office (IPCO)",
+    "countryRegion": "Großbritannien",
+    "mandate": "Unabhängige richterliche Aufsicht („Judicial Commissioners“), die Abhör- und Überwachungsbefehle von MI5, MI6 und GCHQ vorab genehmigen muss."
+  },
+  {
+    "id": 54,
+    "category": "3. Richterliche & unabhängige Genehmigungs",
+    "categoryRaw": "3. Richterliche & unabhängige Genehmigungs",
+    "name": "Foreign Intelligence Surveillance Court (FISC / FISA Court)",
+    "countryRegion": "USA",
+    "mandate": "Spezielles Bundesgericht, das über geheime Überwachungsanträge von NSA und FBI entscheidet."
+  },
+  {
+    "id": 55,
+    "category": "3. Richterliche & unabhängige Genehmigungs",
+    "categoryRaw": "3. Richterliche & unabhängige Genehmigungs",
+    "name": "Privacy and Civil Liberties Oversight Board (PCLOB)",
+    "countryRegion": "USA",
+    "mandate": "Unabhängige Regierungsbehörde, die Anti-Terror- und Überwachungsprogramme auf Grundrechtskonformität prüft."
+  },
+  {
+    "id": 56,
+    "category": "3. Richterliche & unabhängige Genehmigungs",
+    "categoryRaw": "3. Richterliche & unabhängige Genehmigungs",
+    "name": "Tillsynsnämnden för underrättelseverksamhet (SIUN)",
+    "countryRegion": "Schweden",
+    "mandate": "Kontrolliert die technische Fernmeldeaufklärung des schwedischen Dienstes FRA."
+  },
+  {
+    "id": 57,
+    "category": "3. Richterliche & unabhängige Genehmigungs",
+    "categoryRaw": "3. Richterliche & unabhängige Genehmigungs",
+    "name": "Tiedusteluvalvontavaltuutettu (Beauftragter für Nachrichtendienstaufsicht)",
+    "countryRegion": "Finnland",
+    "mandate": "Unabhängige Aufsichtsbehörde für die Rechtmäßigkeit geheimer Nachrichtendienstmethoden."
+  },
+  {
+    "id": 58,
+    "category": "3. Richterliche & unabhängige Genehmigungs",
+    "categoryRaw": "3. Richterliche & unabhängige Genehmigungs",
+    "name": "Tilsynet med Efterretningstjenesterne (TET)",
+    "countryRegion": "Dänemark",
+    "mandate": "Unabhängige Kontrollbehörde für die Datenverarbeitung und Überwachung durch PET und FE."
+  },
+  {
+    "id": 59,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "National Security and Intelligence Committee of Parliamentarians (NSICOP)",
+    "countryRegion": "Kanada",
+    "mandate": "Parlamentarisches Gremium zur Kontrolle von CSIS, CSE und allen kanadischen Sicherheitsbehörden."
+  },
+  {
+    "id": 60,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "National Security and Intelligence Review Agency (NSIRA)",
+    "countryRegion": "Kanada",
+    "mandate": "Unabhängige Expertenkommission zur Prüfung der Rechtmäßigkeit kanadischer Geheimdienstoperationen."
+  },
+  {
+    "id": 61,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "Parliamentary Joint Committee on Intelligence and Security (PJCIS)",
+    "countryRegion": "Australien",
+    "mandate": "Gemeinsamer Parlamentsausschuss zur Kontrolle von ASIO, ASIS und ASD."
+  },
+  {
+    "id": 62,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "Inspector-General of Intelligence and Security (IGIS)",
+    "countryRegion": "Australien",
+    "mandate": "Unabhängige Kontrollinstanz mit weitreichenden Ermittlungs- und Akteneinsichtsrechten gegenüber allen australischen Diensten."
+  },
+  {
+    "id": 63,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "Intelligence and Security Committee (ISC)",
+    "countryRegion": "Neuseeland",
+    "mandate": "Parlamentarisches Gremium zur Überwachung von NZSIS und GCSB."
+  },
+  {
+    "id": 64,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "Inspector-General of Intelligence and Security (IGIS)",
+    "countryRegion": "Neuseeland",
+    "mandate": "Unabhängige Aufsichtsbehörde über die neuseeländischen Nachrichtendienste."
+  },
+  {
+    "id": 65,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "Ausschuss für Nachrichtendienste (Intelligence Committee)",
+    "countryRegion": "Südkorea",
+    "mandate": "Parlamentarischer Ausschuss der südkoreanischen Nationalversammlung zur Kontrolle des National Intelligence Service (NIS)."
+  },
+  {
+    "id": 66,
+    "category": "4. Kontrollgremien außerhalb Europas (Five",
+    "categoryRaw": "4. Kontrollgremien außerhalb Europas (Five",
+    "name": "Ausschuss für Auswärtige Angelegenheiten und Verteidigung (Unterausschuss für Geheimdienste)",
+    "countryRegion": "Israel",
+    "mandate": "Kontrolliert in der Knesset die Arbeit von Mossad, Schin Bet und Aman."
+  },
+  {
+    "id": 67,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags Nordrhein- Westfalen",
+    "countryRegion": "Deutschland",
+    "mandate": "Entscheidet über Abhör- und Postkontrollmaßnahmen des Verfassungsschutzes NRW."
+  },
+  {
+    "id": 68,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Bayerischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht G 10-Maßnahmen des Bayerischen Landesamtes für Verfassungsschutz."
+  },
+  {
+    "id": 69,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags von Baden-Württemberg",
+    "countryRegion": "Deutschland",
+    "mandate": "Genehmigt und kontrolliert Eingriffe in das Fernmeldegeheimnis in Baden-Württemberg."
+  },
+  {
+    "id": 70,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Hessischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrollinstanz für G 10-Anordnungen des hessischen Verfassungsschutzes."
+  },
+  {
+    "id": 71,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Niedersächsischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überprüft Überwachungsmaßnahmen des niedersächsischen Verfassungsschutzes."
+  },
+  {
+    "id": 72,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Abgeordnetenhauses von Berlin",
+    "countryRegion": "Deutschland",
+    "mandate": "Genehmigt G 10-Maßnahmen der Berliner Senatsverwaltung für Inneres (Abteilung Verfassungsschutz)."
+  },
+  {
+    "id": 73,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission der Hamburgischen Bürgerschaft",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert die Fernmelde- und Postüberwachung des Landesamtes für Verfassungsschutz Hamburg."
+  },
+  {
+    "id": 74,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Sächsischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht G 10-Maßnahmen des sächsischen Verfassungsschutzes."
+  },
+  {
+    "id": 75,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags Rheinland- Pfalz",
+    "countryRegion": "Deutschland",
+    "mandate": "Genehmigt Überwachungsmaßnahmen des Verfassungsschutzes in Rheinland-Pfalz."
+  },
+  {
+    "id": 76,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Schleswig- Holsteinischen Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrollinstanz für den Verfassungsschutz Schleswig-Holstein."
+  },
+  {
+    "id": 77,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags Brandenburg",
+    "countryRegion": "Deutschland",
+    "mandate": "Entscheidet über G 10-Anträge des brandenburgischen Verfassungsschutzes."
+  },
+  {
+    "id": 78,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Thüringer Landtags",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht G 10-Anordnungen des Amtes für Verfassungsschutz Thüringen."
+  },
+  {
+    "id": 79,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags von Sachsen-Anhalt",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrolliert Eingriffe in das Fernmeldegeheimnis in Sachsen-Anhalt."
+  },
+  {
+    "id": 80,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags Mecklenburg-Vorpommern",
+    "countryRegion": "Deutschland",
+    "mandate": "Genehmigt G 10-Maßnahmen des Verfassungsschutzes Mecklenburg-Vorpommern."
+  },
+  {
+    "id": 81,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission der Bremischen Bürgerschaft",
+    "countryRegion": "Deutschland",
+    "mandate": "Überwacht Überwachungsmaßnahmen des Landesamtes für Verfassungsschutz Bremen."
+  },
+  {
+    "id": 82,
+    "category": "Die 16 Landes-G-10-Kommissionen in Deutschland",
+    "categoryRaw": "1. Die 16 Landes-G-10-Kommissionen in Deut",
+    "name": "G 10-Kommission des Landtags des Saarlandes",
+    "countryRegion": "Deutschland",
+    "mandate": "Kontrollinstanz für G 10-Maßnahmen im Saarland."
+  },
+  {
+    "id": 83,
+    "category": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "categoryRaw": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "name": "Ständiger Bevollmächtigter des Parlamentarischen Kontrollgremiums (Bundestag)",
+    "countryRegion": "Deutschland",
+    "mandate": "Gesetzlich verankertes Hilfsorgan des PKGr, das mit eigenem Stab im Auftrag der Abgeordneten Akten auswertet, Dienste prüft und Ermittlungen durchführt."
+  },
+  {
+    "id": 84,
+    "category": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "categoryRaw": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "name": "Bundesrechnungshof",
+    "countryRegion": "Prüfungsgebiet Sicherheitsbehörden / Geheimprüfung",
+    "mandate": "Prüft unter strenger Geheimhaltung die Haushalts- und Wirtschaftsführung von BND, BfV und MAD (oft in enger Abstimmung mit dem Vertrauensgremium)."
+  },
+  {
+    "id": 85,
+    "category": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "categoryRaw": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "name": "Datenschutzbeauftragte der Bundesländer (Aufsicht über Landesverfassungsschutz)",
+    "countryRegion": "Deutschland",
+    "mandate": "Jeder Landesdatenschutzbeauftragte besitzt eigene gesetzliche Kontrollrechte für die Dateien und Register des jeweiligen Landesamtes für Verfassungsschutz."
+  },
+  {
+    "id": 86,
+    "category": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "categoryRaw": "2. Weitere deutsche Kontroll- und Aufsicht",
+    "name": "Zentraler Kreditausschuss / BaFin",
+    "countryRegion": "Kontenabruf- und Finanzaufsichtskontrolle",
+    "mandate": "Überwacht die gesetzlichen Schnittstellen, über die Sicherheitsbehörden und Nachrichtendienste im Rahmen der Terrorismusbekämpfung Stammdaten abfragen dürfen."
+  },
+  {
+    "id": 87,
+    "category": "3. „Inspectors General“ & interne/unabhäng",
+    "categoryRaw": "3. „Inspectors General“ & interne/unabhäng",
+    "name": "Office of the Inspector General of the Intelligence Community (ICIG)",
+    "countryRegion": "USA",
+    "mandate": "Überwacht als dachübergreifender Generalinspekteur alle 18 US- Nachrichtendienste auf Rechtsverstöße, Verschwendung und Missbrauch."
+  },
+  {
+    "id": 88,
+    "category": "3. „Inspectors General“ & interne/unabhäng",
+    "categoryRaw": "3. „Inspectors General“ & interne/unabhäng",
+    "name": "CIA Office of Inspector General (CIA OIG)",
+    "countryRegion": "USA",
+    "mandate": "Unabhängige Kontroll- und Ermittlungsinstanz innerhalb der Central Intelligence Agency, die dem US-Kongress direkt berichtspflichtig ist."
+  },
+  {
+    "id": 89,
+    "category": "3. „Inspectors General“ & interne/unabhäng",
+    "categoryRaw": "3. „Inspectors General“ & interne/unabhäng",
+    "name": "NSA Office of Inspector General (NSA OIG)",
+    "countryRegion": "USA",
+    "mandate": "Prüft die Rechtmäßigkeit der technischen Fernmeldeaufklärung und Cybersicherheitsprogramme der National Security Agency."
+  },
+  {
+    "id": 90,
+    "category": "3. „Inspectors General“ & interne/unabhäng",
+    "categoryRaw": "3. „Inspectors General“ & interne/unabhäng",
+    "name": "Department of Justice Office of the Inspector General (DOJ OIG)",
+    "countryRegion": "USA",
+    "mandate": "Kontrolliert unter anderem das FBI und dessen Einsatz von Überwachungs- und FISA-Befugnissen."
+  },
+  {
+    "id": 91,
+    "category": "3. „Inspectors General“ & interne/unabhäng",
+    "categoryRaw": "3. „Inspectors General“ & interne/unabhäng",
+    "name": "Intelligence Commissioner (IC)",
+    "countryRegion": "Kanada",
+    "mandate": "Quasi-richterliche Kontrollinstanz (vergleichbar mit der G 10- Kommission), die bestimmte Geheimdienst- und Cyberoperationen von CSE und CSIS vorab genehmigen muss."
+  },
+  {
+    "id": 92,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Délégation parlementaire au renseignement (Sénat)",
+    "countryRegion": "Frankreich",
+    "mandate": "Die Senatsseite der gemeinsamen französischen Geheimdienst- Kontrolldelegation."
+  },
+  {
+    "id": 93,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Commission consultative du secret de la défense nationale (CCSDN)",
+    "countryRegion": "Frankreich",
+    "mandate": "Unabhängige Kommission, die entscheidet, ob geheime Militär- und Geheimdienstakten für Gerichtsverfahren freigegeben („deklassifiziert“) werden dürfen."
+  },
+  {
+    "id": 94,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Kamercommissie voor de Inlichtingen- en Veiligheidsdiensten (CIVD)",
+    "countryRegion": "Niederlande",
+    "mandate": "Streng vertraulicher Ausschuss der niederländischen Zweiten Kammer („Commissie Stiekem“), der von der Regierung über geheime Operationen unterrichtet wird."
+  },
+  {
+    "id": 95,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Toetsingscommissie Inzet Bevoegdheden (TIB)",
+    "countryRegion": "Niederlande",
+    "mandate": "Bindende Vorab-Prüfkommission (vergleichbar mit der G 10- Kommission), ohne deren Zustimmung AIVD und MIVD keine besonderen Überwachungsmaßnahmen starten dürfen."
+  },
+  {
+    "id": 96,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Sonderausschuss für die Kontrolle der Nachrichtendienste (KNS)",
+    "countryRegion": "Slowakei",
+    "mandate": "Kontrolliert im slowakischen Nationalrat den Nachrichtendienst SIS sowie den Militärischen Nachrichtendienst (VS)."
+  },
+  {
+    "id": 97,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Kommission für nationale Sicherheit und Verteidigung",
+    "countryRegion": "Litauen",
+    "mandate": "Übt im litauischen Seimas die parlamentarische Aufsicht über das Staatssicherheitsdepartement (VSD) und den Militärgeheimdienst (AOTD) aus."
+  },
+  {
+    "id": 98,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Ausschuss für nationale Sicherheit",
+    "countryRegion": "Lettland",
+    "mandate": "Kontrolliert in der lettischen Saeima die Sicherheitsbehörden SAB, VDD und MIDD."
+  },
+  {
+    "id": 99,
+    "category": "4. Weitere nationale Parlaments- und Sonde",
+    "categoryRaw": "4. Weitere nationale Parlaments- und Sonde",
+    "name": "Ausschuss für die Kontrolle der Sicherheits- und Nachrichtendienste",
+    "countryRegion": "Rumänien",
+    "mandate": "Gemeinsame Kommissionen des rumänischen Parlaments zur Überwachung des Inlandsdienstes SRI und des Auslandsdienstes SIE."
+  },
+  {
+    "id": 100,
+    "category": "Spezialisierte Geheimdienst- & Überwachungsgerichte",
+    "categoryRaw": "1. Spezialisierte Geheimdienst- & Überwach",
+    "name": "Investigatory Powers Tribunal (IPT)",
+    "countryRegion": "Großbritannien",
+    "mandate": "Spezialgericht, das Beschwerden von Bürgern über mutmaßlich rechtswidrige Überwachung durch MI5, MI6, GCHQ oder Polizeibehörden untersucht."
+  },
+  {
+    "id": 101,
+    "category": "Spezialisierte Geheimdienst- & Überwachungsgerichte",
+    "categoryRaw": "1. Spezialisierte Geheimdienst- & Überwach",
+    "name": "Foreign Intelligence Surveillance Court of Review (FISCR)",
+    "countryRegion": "USA",
+    "mandate": "Berufungsgericht oberhalb des FISA-Gerichts, das abgelehnte Überwachungsanträge von NSA und FBI überprüft."
+  },
+  {
+    "id": 102,
+    "category": "Spezialisierte Geheimdienst- & Überwachungsgerichte",
+    "categoryRaw": "1. Spezialisierte Geheimdienst- & Überwach",
+    "name": "Special Advocate System / Special Immigration Appeals Commission (SIAC)",
+    "countryRegion": "Großbritannien",
+    "mandate": "Gericht mit sicherheitsüberprüften Sonderanwälten, die in geheimen Verfahren Geheimdienstbeweise anfechten dürfen."
+  },
+  {
+    "id": 103,
+    "category": "Spezialisierte Geheimdienst- & Überwachungsgerichte",
+    "categoryRaw": "1. Spezialisierte Geheimdienst- & Überwach",
+    "name": "Bundesverwaltungsgericht",
+    "countryRegion": "Fachsenate nach § 189 VwGO / Geheimschutzverfahren (Deutschland)",
+    "mandate": "Entscheidet in „In-Camera-Verfahren“ unter Ausschluss der Öffentlichkeit, ob Bundesbehörden oder Nachrichtendienste Akten zu Recht als geheim einstufen."
+  },
+  {
+    "id": 104,
+    "category": "Spezialisierte Geheimdienst- & Überwachungsgerichte",
+    "categoryRaw": "1. Spezialisierte Geheimdienst- & Überwach",
+    "name": "Bundesgerichtshof",
+    "countryRegion": "Ermittlungsrichter für Staatsschutzsachen (Deutschland)",
+    "mandate": "Genehmigt unter anderem verdeckte Ermittlungsmaßnahmen, Online-Durchsuchungen und Telekommunikationsüberwachungen bei Staatsschutzdelikten des Generalbundesanwalts."
+  },
+  {
+    "id": 105,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ausschuss für die Kontrolle der Nachrichtendienste (Bulgarische Nationalversammlung)",
+    "countryRegion": "Bulgarien",
+    "mandate": "Kontrolliert den Staatssicherheitsdienst DANS sowie den militärischen und zivilen Auslandsdienst."
+  },
+  {
+    "id": 106,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ausschuss für Verteidigung und Sicherheit (Parlament von Montenegro)",
+    "countryRegion": "Montenegro",
+    "mandate": "Übt die parlamentarische Aufsicht über die Nationale Sicherheitsagentur (ANB) aus."
+  },
+  {
+    "id": 107,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ausschuss für die Aufsicht über die Arbeit von UBK/ANB und AR",
+    "countryRegion": "Nordmazedonien",
+    "mandate": "Parlamentarisches Kontrollgremium für den nordmazedonischen Sicherheits- und Nachrichtendienst."
+  },
+  {
+    "id": 108,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ausschuss für die Kontrolle der Sicherheitsdienste (Nationalversammlung Serbiens)",
+    "countryRegion": "Serbien",
+    "mandate": "Überwacht die Dienste BIA, VBA und VOA."
+  },
+  {
+    "id": 109,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Gemeinsame Kommission für die Aufsicht über die Arbeit der OSA",
+    "countryRegion": "Bosnien und Herzegowina",
+    "mandate": "Kontrolliert im Parlament die Arbeit des Nachrichtendienstes OSA- OBA."
+  },
+  {
+    "id": 110,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ausschuss für nationale Sicherheit (Parlament Albaniens)",
+    "countryRegion": "Albanien",
+    "mandate": "Übt die parlamentarische Aufsicht über den albanischen Staatssicherheitsdienst SHISH aus."
+  },
+  {
+    "id": 111,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ständiger Ausschuss für Institutionen und Sicherheit (Repräsentantenhaus)",
+    "countryRegion": "Zypern",
+    "mandate": "Kontrolliert den zyprischen Nachrichtendienst KYP."
+  },
+  {
+    "id": 112,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Sicherheitskomitee (Security Committee)",
+    "countryRegion": "Malta",
+    "mandate": "Parlamentsausschuss zur Aufsicht über den maltesischen Sicherheitsdienst (Malta Security Service)."
+  },
+  {
+    "id": 113,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Ausschuss für Justiz, Verteidigung und innere Angelegenheiten (Garde-Aufsicht)",
+    "countryRegion": "Irland",
+    "mandate": "Überwacht im irischen Parlament (Oireachtas) die Sicherheits- und Nachrichtendiensteinheiten der Garda Síochána sowie den militärischen Nachrichtendienst (J2)."
+  },
+  {
+    "id": 114,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Independent Examiner of Legislation (Counter-Terrorism)",
+    "countryRegion": "Irland",
+    "mandate": "Unabhängige Prüferstelle für die Anwendung geheimer Sicherheitsund Anti-Terror-Befugnisse in Irland."
+  },
+  {
+    "id": 115,
+    "category": "2. Weitere nationale Parlaments- und Aufsi",
+    "categoryRaw": "2. Weitere nationale Parlaments- und Aufsi",
+    "name": "Parliamentary Assembly of the Council of Europe (PACE)",
+    "countryRegion": "Ausschuss für Recht und Menschenrechte",
+    "mandate": "Befasst sich regelmäßig mit grenzüberschreitender Geheimdienstkontrolle und den Menschenrechtsstandards von Überwachungsgesetzen in den 46 Mitgliedstaaten des Europarats."
+  },
+  {
+    "id": 116,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Comisión Bicameral de Fiscalización de los Organismos y Actividades de Inteligencia",
+    "countryRegion": "Argentinien",
+    "mandate": "Gemeinsamer Ausschuss beider Parlamentskammern zur Kontrolle des argentinischen Nachrichtendienstsystems."
+  },
+  {
+    "id": 117,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Comissão Mista de Controle das Atividades de Inteligência (CCAI)",
+    "countryRegion": "Brasilien",
+    "mandate": "Gemeinsame Kontrollkommission des brasilianischen Nationalkongresses für den Dienst ABIN."
+  },
+  {
+    "id": 118,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Comisión de Inteligencia (Cámara de Diputados / Senado)",
+    "countryRegion": "Chile",
+    "mandate": "Parlamentarische Aufsichtsgremien für die chilenische Agencia Nacional de Inteligencia (ANI)."
+  },
+  {
+    "id": 119,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Comisión Legal de Seguimiento a las Actividades de Inteligencia y Contrainteligencia",
+    "countryRegion": "Kolumbien",
+    "mandate": "Gesetzliche Kontrollkommission des kolumbianischen Kongresses für die Sicherheits- und Nachrichtendienste (DNI)."
+  },
+  {
+    "id": 120,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Comisión Bicameral de Seguridad Nacional",
+    "countryRegion": "Mexiko",
+    "mandate": "Kontrolliert im mexikanischen Kongress das Centro Nacional de Inteligencia (CNI)."
+  },
+  {
+    "id": 121,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Joint Standing Committee on Intelligence (JSCI)",
+    "countryRegion": "Südafrika",
+    "mandate": "Gemeinsamer Parlamentsausschuss zur Überwachung der State Security Agency (SSA) und der militärischen Aufklärung."
+  },
+  {
+    "id": 122,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Inspector-General of Intelligence (IGI)",
+    "countryRegion": "Südafrika",
+    "mandate": "Unabhängige Kontrollbehörde zur Prüfung der Verfassungsmäßigkeit und Rechtmäßigkeit südafrikanischer Geheimdienste."
+  },
+  {
+    "id": 123,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Ausschuss für Nachrichtendienste und Sicherheitsüberwachung (Joho Kanshi Shinsakai)",
+    "countryRegion": "Japan",
+    "mandate": "Spezielle Kontrollausschüsse beider Kammern des japanischen Parlaments zur Überwachung der Einstufung und Verwaltung von Staatsgeheimnissen."
+  },
+  {
+    "id": 124,
+    "category": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "categoryRaw": "3. Kontrollgremien in Amerika, Asien, Afri",
+    "name": "Independent National Security Legislation Monitor (INSLM)",
+    "countryRegion": "Australien",
+    "mandate": "Unabhängige Prüfinstanz, die kontinuierlich die Wirksamkeit und Verhältnismäßigkeit der australischen Geheimdienst- und Sicherheitsgesetze kontrolliert."
+  },
+  {
+    "id": 125,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "Public Interest Declassification Board (PIDB)",
+    "countryRegion": "USA",
+    "mandate": "Beratungsgremium für den US-Präsidenten und den Kongress zur systematischen Freigabe („Deklassifizierung“) geheimer Akten."
+  },
+  {
+    "id": 126,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "Information Security Oversight Office (ISOO)",
+    "countryRegion": "USA",
+    "mandate": "Überwacht das gesamte System der Geheimhaltungsstufen („Classified National Security Information“) in den US-Behörden."
+  },
+  {
+    "id": 127,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "Department of Defense Office of Inspector General (DoD OIG)",
+    "countryRegion": "USA",
+    "mandate": "Kontrolliert unter anderem die militärischen Nachrichtendienste DIA, NGA und NRO."
+  },
+  {
+    "id": 128,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "President's Intelligence Advisory Board (PIAB) & Intelligence Oversight Board (IOB)",
+    "countryRegion": "USA",
+    "mandate": "Präsidiale Aufsichtsgremien, die unrechtmäßige oder problematische Geheimdienstaktivitäten untersuchen und melden."
+  },
+  {
+    "id": 129,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "Venedig-Kommission des Europarats (Europäische Kommission für Demokratie durch Recht)",
+    "countryRegion": "International / EU",
+    "mandate": "Verfasst rechtsvergleichende Gutachten und Kontrollstandards für demokratische Geheimdienstaufsicht in Europa."
+  },
+  {
+    "id": 130,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "OSZE-Büro für demokratische Institutionen und Menschenrechte (ODIHR)",
+    "countryRegion": "International / EU",
+    "mandate": "Entwickelt Leitlinien und Prüfstandards für die parlamentarische Kontrolle des Sicherheits- und Geheimdienstsektors."
+  },
+  {
+    "id": 131,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "DCAF",
+    "countryRegion": "Geneva Centre for Security Sector Governance",
+    "mandate": "Internationale Stiftung mit Sitz in Genf, die Parlamente und Kontrollgremien weltweit beim Aufbau demokratischer Geheimdienstaufsicht berät und schult."
+  },
+  {
+    "id": 132,
+    "category": "Weitere US-amerikanische & internationale Netzwerke",
+    "categoryRaw": "4. Weitere US-amerikanische & internationa",
+    "name": "European Intelligence Oversight Network / Netzwerke der nationalen Kontrollbehörden",
+    "countryRegion": "International / EU",
+    "mandate": "Zusammenschluss europäischer Geheimdienst-Aufsichtsbehörden (u. a. aus Deutschland, Niederlanden, Belgien, Frankreich, Norwegen, Dänemark und der Schweiz) zur Abstimmung bei grenzüberschreitender Überwachung."
+  }
+]

@@ -1,0 +1,440 @@
+{
+  "subtitle": "Geography · Geodesy · Geometry · Time · Navigation · Altimetry · Geomagnetism · Spatial Reference Systems",
+  "stand": "26.11.2026",
+  "intro": "Die geografischen, geodätischen und geografisch definierten Nullpunkte der Erde (Earth Zero Points) unterscheiden sich je nachdem, welches Koordinatensystem, welche Höhenmessung, welche Zeitrechnung oder welches geografische Bezugssystem zugrunde gelegt wird. Der bekannteste globale Nullpunkt ist 0° geografische Breite / 0° geografische Länge – der Schnittpunkt des Äquators mit dem Nullmeridian im Atlantischen Ozean.",
+  "completenessNote": "Eine vollständige Liste sämtlicher Nullpunkte weltweit ist nicht endlich festgelegt, da jedes Land, jede Stadt und jedes lokale Koordinatensystem eigene Referenzpunkte definieren kann. Die nationalen Kilometer-Nullpunkte in Abschnitt 4 stellen eine Auswahl dar und wurden nicht einzeln überprüft.",
+  "categories": [
+    {
+      "id": "global-geographic",
+      "number": 1,
+      "title": "Globale geografische Nullpunkte",
+      "count": 9
+    },
+    {
+      "id": "geodetic-fundamental",
+      "number": 2,
+      "title": "Geodätische Fundamentalpunkte",
+      "count": 8
+    },
+    {
+      "id": "vertical-elevation",
+      "number": 3,
+      "title": "Höhen-Nullpunkte der Erde",
+      "count": 7
+    },
+    {
+      "id": "kilometre-zero",
+      "number": 4,
+      "title": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "count": 16
+    },
+    {
+      "id": "scientific-systems",
+      "number": 5,
+      "title": "Wissenschaftliche Null- und Referenzsysteme",
+      "count": 10
+    }
+  ],
+  "points": [
+    {
+      "id": 1,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Null Island",
+      "locationOrCode": "0° N / 0° E",
+      "description": "Globaler geografischer Koordinatennullpunkt (mathematisch definierter Punkt im Golf von Guinea)"
+    },
+    {
+      "id": 2,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Greenwich",
+      "locationOrCode": "London, Großbritannien",
+      "description": "Historischer Nullmeridian"
+    },
+    {
+      "id": 3,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "IERS Reference Meridian",
+      "locationOrCode": "0° Länge",
+      "description": "Moderner internationaler Nullmeridian"
+    },
+    {
+      "id": 4,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Äquator",
+      "locationOrCode": "0° Breite",
+      "description": "Trennung Nord- und Südhalbkugel"
+    },
+    {
+      "id": 5,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Antimeridian",
+      "locationOrCode": "180° Länge",
+      "description": "Gegenmeridian"
+    },
+    {
+      "id": 6,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Antipode von Null Island",
+      "locationOrCode": "0° / 180°",
+      "description": "Gegenpunkt des geografischen Nullpunkts"
+    },
+    {
+      "id": 7,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Geografischer Nordpol",
+      "locationOrCode": "90° N",
+      "description": "Nördlicher Rotationspol"
+    },
+    {
+      "id": 8,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Geografischer Südpol",
+      "locationOrCode": "90° S",
+      "description": "Südlicher Rotationspol"
+    },
+    {
+      "id": 9,
+      "categoryId": "global-geographic",
+      "categoryLabel": "Globale geografische Nullpunkte",
+      "name": "Geozentrum",
+      "locationOrCode": "X=0, Y=0, Z=0",
+      "description": "Erdschwerpunkt als Ursprung geozentrischer Systeme"
+    },
+    {
+      "id": 10,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Deutschland",
+      "locationOrCode": "Rauenberg, Berlin",
+      "description": "Bezugspunkt historischer / moderner Landesvermessungssysteme"
+    },
+    {
+      "id": 11,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Schweiz",
+      "locationOrCode": "Fundamentalstation Zimmerwald",
+      "description": "Moderner geodätischer Landesvermessungspunkt der Schweiz"
+    },
+    {
+      "id": 12,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Schweiz (historisch)",
+      "locationOrCode": "Alte Sternwarte Bern",
+      "description": "Historischer Fundamentalpunkt der Schweizer Landesvermessung"
+    },
+    {
+      "id": 13,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Frankreich",
+      "locationOrCode": "Panthéon, Paris",
+      "description": "Geodätischer Fundamentalpunkt Frankreichs"
+    },
+    {
+      "id": 14,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Italien",
+      "locationOrCode": "Monte Mario, Rom",
+      "description": "Geodätischer Fundamentalpunkt Italiens"
+    },
+    {
+      "id": 15,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Niederlande",
+      "locationOrCode": "Amersfoort",
+      "description": "Geodätischer Fundamentalpunkt der Niederlande"
+    },
+    {
+      "id": 16,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "Japan",
+      "locationOrCode": "Tokyo Datum – historischer Bezugspunkt",
+      "description": "Historischer geodätischer Bezugspunkt Japans"
+    },
+    {
+      "id": 17,
+      "categoryId": "geodetic-fundamental",
+      "categoryLabel": "Geodätische Fundamentalpunkte",
+      "name": "USA",
+      "locationOrCode": "Meades Ranch, Kansas – NAD27",
+      "description": "Historischer geodätischer Fundamentalpunkt Nordamerikas (NAD27)"
+    },
+    {
+      "id": 18,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Amsterdam",
+      "locationOrCode": "Niederlande",
+      "description": "Normal Amsterdams Peil (NAP) – Höhenbezug unter anderem für Deutschland"
+    },
+    {
+      "id": 19,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Marseille",
+      "locationOrCode": "Frankreich",
+      "description": "Mediterraner Höhenreferenzpegel"
+    },
+    {
+      "id": 20,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Repère Pierre du Niton",
+      "locationOrCode": "Schweiz",
+      "description": "Höhenfundamentalpunkt in Genf (festgelegte 373,60 m ü. M.)"
+    },
+    {
+      "id": 21,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Triest",
+      "locationOrCode": "Italien",
+      "description": "Historischer Höhenbezugspegel unter anderem für Österreich"
+    },
+    {
+      "id": 22,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Kronstadt",
+      "locationOrCode": "Russland",
+      "description": "Historischer Höhenreferenzpegel des baltischen Höhensystems"
+    },
+    {
+      "id": 23,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Alicante",
+      "locationOrCode": "Spanien",
+      "description": "Nationale Höhenreferenz"
+    },
+    {
+      "id": 24,
+      "categoryId": "vertical-elevation",
+      "categoryLabel": "Höhen-Nullpunkte der Erde",
+      "name": "Newlyn",
+      "locationOrCode": "Großbritannien",
+      "description": "Nationale Höhenreferenz"
+    },
+    {
+      "id": 25,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Frankreich",
+      "locationOrCode": "Point Zéro, Notre-Dame, Paris",
+      "description": "Nationaler Kilometer-Nullpunkt Frankreichs"
+    },
+    {
+      "id": 26,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Spanien",
+      "locationOrCode": "Kilómetro Cero, Puerta del Sol, Madrid",
+      "description": "Nationaler Kilometer-Nullpunkt Spaniens"
+    },
+    {
+      "id": 27,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Italien",
+      "locationOrCode": "Milliarium Aureum, Rom (historisch)",
+      "description": "Historischer Kilometer-Nullpunkt in Rom"
+    },
+    {
+      "id": 28,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Großbritannien",
+      "locationOrCode": "Charing Cross, London",
+      "description": "Nationaler Kilometer-Nullpunkt Großbritanniens"
+    },
+    {
+      "id": 29,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "USA",
+      "locationOrCode": "Zero Milestone, Washington D.C.",
+      "description": "Nationaler Kilometer-Nullpunkt der USA"
+    },
+    {
+      "id": 30,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Argentinien",
+      "locationOrCode": "Kilómetro Cero, Buenos Aires",
+      "description": "Nationaler Kilometer-Nullpunkt Argentiniens"
+    },
+    {
+      "id": 31,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Brasilien",
+      "locationOrCode": "Marco Zero, Praça da Sé, São Paulo",
+      "description": "Nationaler Kilometer-Nullpunkt Brasiliens"
+    },
+    {
+      "id": 32,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Japan",
+      "locationOrCode": "Nihonbashi, Tokio",
+      "description": "Nationaler Kilometer-Nullpunkt Japans"
+    },
+    {
+      "id": 33,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Philippinen",
+      "locationOrCode": "Kilometer Zero, Rizal Park, Manila",
+      "description": "Nationaler Kilometer-Nullpunkt der Philippinen"
+    },
+    {
+      "id": 34,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Ungarn",
+      "locationOrCode": "Zero Kilometre Stone, Budapest",
+      "description": "Nationaler Kilometer-Nullpunkt Ungarns"
+    },
+    {
+      "id": 35,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Russland",
+      "locationOrCode": "Kilometer Zero, Moskau",
+      "description": "Nationaler Kilometer-Nullpunkt Russlands"
+    },
+    {
+      "id": 36,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Rumänien",
+      "locationOrCode": "Kilometer Zero, Bukarest",
+      "description": "Nationaler Kilometer-Nullpunkt Rumäniens"
+    },
+    {
+      "id": 37,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Mexiko",
+      "locationOrCode": "Kilometer Zero, Mexiko-Stadt",
+      "description": "Nationaler Kilometer-Nullpunkt Mexikos"
+    },
+    {
+      "id": 38,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Portugal",
+      "locationOrCode": "Kilometer Zero der N2, Chaves",
+      "description": "Nationaler Kilometer-Nullpunkt Portugals"
+    },
+    {
+      "id": 39,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Indien",
+      "locationOrCode": "Zero Mile Stone, Nagpur",
+      "description": "Nationaler Kilometer-Nullpunkt Indiens"
+    },
+    {
+      "id": 40,
+      "categoryId": "kilometre-zero",
+      "categoryLabel": "Nationale Kilometer-Nullpunkte (Kilometre Zero)",
+      "name": "Kuba",
+      "locationOrCode": "Kilometer Zero, Capitolio, Havanna",
+      "description": "Nationaler Kilometer-Nullpunkt Kubas"
+    },
+    {
+      "id": 41,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "WGS84",
+      "locationOrCode": "Global (GNSS)",
+      "description": "Globales geografisches Referenzsystem"
+    },
+    {
+      "id": 42,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "ITRS / ITRF",
+      "locationOrCode": "International (IERS)",
+      "description": "Internationales terrestrisches Referenzsystem"
+    },
+    {
+      "id": 43,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "ETRS89",
+      "locationOrCode": "Europa",
+      "description": "Europäisches terrestrisches Referenzsystem"
+    },
+    {
+      "id": 44,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "ECEF",
+      "locationOrCode": "X, Y, Z (Geozentrisch)",
+      "description": "Erdzentriertes, erdfestes Koordinatensystem"
+    },
+    {
+      "id": 45,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "EVRS",
+      "locationOrCode": "Europa (Altimetrie)",
+      "description": "Europäisches Höhenreferenzsystem"
+    },
+    {
+      "id": 46,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "UTC",
+      "locationOrCode": "Zeitstandard",
+      "description": "Internationaler Zeitstandard"
+    },
+    {
+      "id": 47,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "GMT",
+      "locationOrCode": "Greenwich",
+      "description": "Historischer Zeitbezug zu Greenwich"
+    },
+    {
+      "id": 48,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "Geoid",
+      "locationOrCode": "Äquipotentialfläche",
+      "description": "Physikalische Höhenreferenzfläche"
+    },
+    {
+      "id": 49,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "Magnetischer Äquator",
+      "locationOrCode": "Inklination 0°",
+      "description": "Linie mit magnetischer Inklination von 0°"
+    },
+    {
+      "id": 50,
+      "categoryId": "scientific-systems",
+      "categoryLabel": "Wissenschaftliche Null- und Referenzsysteme",
+      "name": "Geomagnetische Pole",
+      "locationOrCode": "Dipol-Referenz",
+      "description": "Referenzpunkte eines idealisierten Erdmagnetfelds"
+    }
+  ]
+}
